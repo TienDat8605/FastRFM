@@ -20,8 +20,10 @@ code, proposals, hypotheses, manuscript drafts, reference papers, and reports.
 
 Proposals and projected speedups are research hypotheses; consult the experiment
 reports for measured outcomes and limitations. Dataset downloads, licensed body
-models, checkpoints, and runtime archives remain local. Preparation scripts and
-protocols document how to obtain inputs and reproduce runs.
+models, checkpoints, and runtime archives remain local. Their canonical files
+are under `research_portfolio/_shared/`; archive names at this root are
+compatibility links. Preparation scripts and protocols document how to obtain
+inputs and reproduce runs.
 
 ## PoseD-Flow reproduction workspace
 

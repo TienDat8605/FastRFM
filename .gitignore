@@ -38,3 +38,14 @@ data/downloads/
 *.egg-info/
 build/
 dist/
+
+# Local dataset and workspace-snapshot archives. Canonical files live under
+# research_portfolio/_shared/; these root names are compatibility symlinks.
+/EHF.zip
+/CMU.tar.bz2
+/KIT.tar.bz2
+/BMLmovi.tar.bz2
+/hpe_code_and_notes.zip
+/hpe_code_and_notes_with_papers.zip
+/proposals.zip
+research_portfolio/_shared/artifacts/snapshots/
