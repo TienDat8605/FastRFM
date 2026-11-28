@@ -1,0 +1,21 @@
+{
+  "geometric_fit_copy_byte_identical_44_images": true,
+  "rng_observations_independent_of_hypothesis_seed": true,
+  "rng_source_noise_independent_of_observation_setting": true,
+  "leakage_E0_inputs_and_outputs_byte_identical_under_target_perturbation": {
+    "arms": [
+      "b_geom3",
+      "c_pose_only",
+      "c_one_step",
+      "d_rfm_20x2"
+    ],
+    "images": 44,
+    "variants": [
+      "hidden joints + all vertices",
+      "all target fields"
+    ]
+  },
+  "E1_E2_read_target_joints_only_where_mask_true": true,
+  "E2_dropout_removed_from_mask_and_confidence": true,
+  "note": "Software verification only; not scientific evidence."
+}

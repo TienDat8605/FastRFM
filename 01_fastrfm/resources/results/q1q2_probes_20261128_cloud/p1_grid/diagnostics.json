@@ -1,0 +1,684 @@
+{
+  "e1_camera_consistency": {
+    "note": "oracle = target joints projected with the evidence camera as the prompt specifies; detector = cached E0 keypoints, rows with mask and confidence > 0.5. A scale far from 1 means the evidence camera and the true camera disagree, so sigma = 0 is not 'perfect evidence' for a fitter that cannot move the camera/translation.",
+    "n_images": 40,
+    "n_images_with_target_behind_camera": 4,
+    "groups_with_target_behind_camera": [
+      "outdoors_crosscountry_00"
+    ],
+    "median_rms_px_oracle_vs_detector": 36.316450119018555,
+    "median_scale_detector_over_oracle": 0.8999777138233185,
+    "scale_p10_p90": [
+      0.8774639248847962,
+      0.9133954524993897
+    ],
+    "median_shift_px": 5.310288429260254,
+    "median_rms_px_after_scale_and_shift": 15.923688888549805,
+    "per_image": [
+      {
+        "id": "outdoors_freestyle_01/image_00091/p0",
+        "group": "outdoors_freestyle_01",
+        "all_target_joints_in_front_of_camera": true,
+        "min_target_depth_m": 5.489573955535889,
+        "n_joints": 11,
+        "rms_px_oracle_vs_detector": 21.135000228881836,
+        "scale_detector_over_oracle": 0.880272388458252,
+        "shift_px": 2.055743932723999,
+        "rms_px_after_scale_and_shift": 10.814294815063477
+      },
+      {
+        "id": "courtyard_jumpBench_01/image_00206/p0",
+        "group": "courtyard_jumpBench_01",
+        "all_target_joints_in_front_of_camera": true,
+        "min_target_depth_m": 3.093099594116211,
+        "n_joints": 12,
+        "rms_px_oracle_vs_detector": 44.1400146484375,
+        "scale_detector_over_oracle": 0.8697937726974487,
+        "shift_px": 8.677863121032715,
+        "rms_px_after_scale_and_shift": 19.03428840637207
+      },
+      {
+        "id": "courtyard_hug_00/image_00227/p1",
+        "group": "courtyard_hug_00",
+        "all_target_joints_in_front_of_camera": true,
+        "min_target_depth_m": 3.5563111305236816,
+        "n_joints": 10,
+        "rms_px_oracle_vs_detector": 194.54017639160156,
+        "scale_detector_over_oracle": 0.5423572659492493,
+        "shift_px": 102.07243347167969,
+        "rms_px_after_scale_and_shift": 84.91107940673828
+      },
+      {
+        "id": "outdoors_golf_00/image_00227/p0",
+        "group": "outdoors_golf_00",
+        "all_target_joints_in_front_of_camera": true,
+        "min_target_depth_m": 3.9226527214050293,
+        "n_joints": 12,
+        "rms_px_oracle_vs_detector": 37.28943634033203,
+        "scale_detector_over_oracle": 0.9035831689834595,
+        "shift_px": 5.988890171051025,
+        "rms_px_after_scale_and_shift": 10.173844337463379
+      },
+      {
+        "id": "downtown_walkDownhill_00/image_00145/p0",
+        "group": "downtown_walkDownhill_00",
+        "all_target_joints_in_front_of_camera": true,
+        "min_target_depth_m": 1.7197409868240356,
+        "n_joints": 12,
+        "rms_px_oracle_vs_detector": 68.95588684082031,
+        "scale_detector_over_oracle": 0.8783161640167236,
+        "shift_px": 10.350156784057617,
+        "rms_px_after_scale_and_shift": 30.296350479125977
+      },
+      {
+        "id": "outdoors_crosscountry_00/image_00000/p0",
+        "group": "outdoors_crosscountry_00",
+        "all_target_joints_in_front_of_camera": false,
+        "min_target_depth_m": -0.44267773628234863
+      },
+      {
+        "id": "outdoors_parcours_00/image_01100/p0",
+        "group": "outdoors_parcours_00",
+        "all_target_joints_in_front_of_camera": true,
+        "min_target_depth_m": 3.068100929260254,
+        "n_joints": 12,
+        "rms_px_oracle_vs_detector": 46.345970153808594,
+        "scale_detector_over_oracle": 0.886931300163269,
+        "shift_px": 4.716659069061279,
+        "rms_px_after_scale_and_shift": 8.06129264831543
+      },
+      {
+        "id": "courtyard_rangeOfMotions_01/image_00375/p1",
+        "group": "courtyard_rangeOfMotions_01",
+        "all_target_joints_in_front_of_camera": true,
+        "min_target_depth_m": 2.968402624130249,
+        "n_joints": 12,
+        "rms_px_oracle_vs_detector": 43.83698654174805,
+        "scale_detector_over_oracle": 0.9065430164337158,
+        "shift_px": 5.517585277557373,
+        "rms_px_after_scale_and_shift": 19.914997100830078
+      },
+      {
+        "id": "courtyard_basketball_01/image_00957/p0",
+        "group": "courtyard_basketball_01",
+        "all_target_joints_in_front_of_camera": true,
+        "min_target_depth_m": 2.9928696155548096,
+        "n_joints": 12,
+        "rms_px_oracle_vs_detector": 38.07555389404297,
+        "scale_detector_over_oracle": 0.9043083786964417,
+        "shift_px": 9.593317031860352,
+        "rms_px_after_scale_and_shift": 16.396610260009766
+      },
+      {
+        "id": "courtyard_dancing_00/image_00354/p1",
+        "group": "courtyard_dancing_00",
+        "all_target_joints_in_front_of_camera": true,
+        "min_target_depth_m": 2.6646697521209717,
+        "n_joints": 12,
+        "rms_px_oracle_vs_detector": 44.99606704711914,
+        "scale_detector_over_oracle": 0.8907004594802856,
+        "shift_px": 1.952223777770996,
+        "rms_px_after_scale_and_shift": 25.073938369750977
+      },
+      {
+        "id": "outdoors_parcours_01/image_00876/p0",
+        "group": "outdoors_parcours_01",
+        "all_target_joints_in_front_of_camera": true,
+        "min_target_depth_m": 3.020185947418213,
+        "n_joints": 12,
+        "rms_px_oracle_vs_detector": 36.52092742919922,
+        "scale_detector_over_oracle": 0.8849075436592102,
+        "shift_px": 2.828693151473999,
+        "rms_px_after_scale_and_shift": 13.532278060913086
+      },
+      {
+        "id": "outdoors_freestyle_01/image_00181/p0",
+        "group": "outdoors_freestyle_01",
+        "all_target_joints_in_front_of_camera": true,
+        "min_target_depth_m": 2.9505138397216797,
+        "n_joints": 12,
+        "rms_px_oracle_vs_detector": 45.68592071533203,
+        "scale_detector_over_oracle": 0.9111038446426392,
+        "shift_px": 7.888247013092041,
+        "rms_px_after_scale_and_shift": 16.33208465576172
+      },
+      {
+        "id": "courtyard_jumpBench_01/image_00412/p0",
+        "group": "courtyard_jumpBench_01",
+        "all_target_joints_in_front_of_camera": true,
+        "min_target_depth_m": 2.8708178997039795,
+        "n_joints": 12,
+        "rms_px_oracle_vs_detector": 32.00087356567383,
+        "scale_detector_over_oracle": 0.9131877422332764,
+        "shift_px": 2.5485355854034424,
+        "rms_px_after_scale_and_shift": 16.651897430419922
+      },
+      {
+        "id": "courtyard_hug_00/image_00513/p0",
+        "group": "courtyard_hug_00",
+        "all_target_joints_in_front_of_camera": true,
+        "min_target_depth_m": 3.8482532501220703,
+        "n_joints": 12,
+        "rms_px_oracle_vs_detector": 32.48649978637695,
+        "scale_detector_over_oracle": 0.9069740176200867,
+        "shift_px": 5.275343418121338,
+        "rms_px_after_scale_and_shift": 9.254722595214844
+      },
+      {
+        "id": "outdoors_golf_00/image_00113/p0",
+        "group": "outdoors_golf_00",
+        "all_target_joints_in_front_of_camera": true,
+        "min_target_depth_m": 3.8426551818847656,
+        "n_joints": 12,
+        "rms_px_oracle_vs_detector": 28.830942153930664,
+        "scale_detector_over_oracle": 0.9245128631591797,
+        "shift_px": 8.921592712402344,
+        "rms_px_after_scale_and_shift": 9.835857391357422
+      },
+      {
+        "id": "downtown_walkDownhill_00/image_00436/p0",
+        "group": "downtown_walkDownhill_00",
+        "all_target_joints_in_front_of_camera": true,
+        "min_target_depth_m": 8.776541709899902,
+        "n_joints": 12,
+        "rms_px_oracle_vs_detector": 21.06749725341797,
+        "scale_detector_over_oracle": 0.9021816253662109,
+        "shift_px": 8.132288932800293,
+        "rms_px_after_scale_and_shift": 6.444025039672852
+      },
+      {
+        "id": "outdoors_crosscountry_00/image_00382/p0",
+        "group": "outdoors_crosscountry_00",
+        "all_target_joints_in_front_of_camera": false,
+        "min_target_depth_m": -0.6550500392913818
+      },
+      {
+        "id": "outdoors_parcours_00/image_01660/p0",
+        "group": "outdoors_parcours_00",
+        "all_target_joints_in_front_of_camera": true,
+        "min_target_depth_m": 3.7402000427246094,
+        "n_joints": 12,
+        "rms_px_oracle_vs_detector": 24.921751022338867,
+        "scale_detector_over_oracle": 0.9081892967224121,
+        "shift_px": 5.34523344039917,
+        "rms_px_after_scale_and_shift": 10.791849136352539
+      },
+      {
+        "id": "courtyard_rangeOfMotions_01/image_00337/p1",
+        "group": "courtyard_rangeOfMotions_01",
+        "all_target_joints_in_front_of_camera": true,
+        "min_target_depth_m": 2.9600138664245605,
+        "n_joints": 12,
+        "rms_px_oracle_vs_detector": 50.0015983581543,
+        "scale_detector_over_oracle": 0.900669276714325,
+        "shift_px": 9.859811782836914,
+        "rms_px_after_scale_and_shift": 18.03022003173828
+      },
+      {
+        "id": "courtyard_basketball_01/image_00638/p0",
+        "group": "courtyard_basketball_01",
+        "all_target_joints_in_front_of_camera": true,
+        "min_target_depth_m": 2.727715253829956,
+        "n_joints": 12,
+        "rms_px_oracle_vs_detector": 35.78960418701172,
+        "scale_detector_over_oracle": 0.9152648448944092,
+        "shift_px": 1.0225943326950073,
+        "rms_px_after_scale_and_shift": 27.09043312072754
+      },
+      {
+        "id": "courtyard_dancing_00/image_00184/p0",
+        "group": "courtyard_dancing_00",
+        "all_target_joints_in_front_of_camera": true,
+        "min_target_depth_m": 3.2868728637695312,
+        "n_joints": 12,
+        "rms_px_oracle_vs_detector": 51.05154800415039,
+        "scale_detector_over_oracle": 0.895763099193573,
+        "shift_px": 20.310686111450195,
+        "rms_px_after_scale_and_shift": 15.616737365722656
+      },
+      {
+        "id": "outdoors_parcours_01/image_01326/p0",
+        "group": "outdoors_parcours_01",
+        "all_target_joints_in_front_of_camera": true,
+        "min_target_depth_m": 4.124042510986328,
+        "n_joints": 12,
+        "rms_px_oracle_vs_detector": 27.016862869262695,
+        "scale_detector_over_oracle": 0.9025182127952576,
+        "shift_px": 2.7606735229492188,
+        "rms_px_after_scale_and_shift": 9.82864761352539
+      },
+      {
+        "id": "outdoors_freestyle_01/image_00000/p0",
+        "group": "outdoors_freestyle_01",
+        "all_target_joints_in_front_of_camera": true,
+        "min_target_depth_m": 5.276171684265137,
+        "n_joints": 12,
+        "rms_px_oracle_vs_detector": 22.089441299438477,
+        "scale_detector_over_oracle": 0.9043175578117371,
+        "shift_px": 1.2564754486083984,
+        "rms_px_after_scale_and_shift": 7.054436683654785
+      },
+      {
+        "id": "courtyard_jumpBench_01/image_00618/p0",
+        "group": "courtyard_jumpBench_01",
+        "all_target_joints_in_front_of_camera": true,
+        "min_target_depth_m": 3.199319362640381,
+        "n_joints": 12,
+        "rms_px_oracle_vs_detector": 30.0191593170166,
+        "scale_detector_over_oracle": 0.9260867238044739,
+        "shift_px": 8.26358699798584,
+        "rms_px_after_scale_and_shift": 16.230640411376953
+      },
+      {
+        "id": "courtyard_hug_00/image_00451/p1",
+        "group": "courtyard_hug_00",
+        "all_target_joints_in_front_of_camera": true,
+        "min_target_depth_m": 3.660295009613037,
+        "n_joints": 12,
+        "rms_px_oracle_vs_detector": 183.82359313964844,
+        "scale_detector_over_oracle": 0.6005663275718689,
+        "shift_px": 104.08061981201172,
+        "rms_px_after_scale_and_shift": 82.59036254882812
+      },
+      {
+        "id": "outdoors_golf_00/image_00000/p0",
+        "group": "outdoors_golf_00",
+        "all_target_joints_in_front_of_camera": true,
+        "min_target_depth_m": 4.022134304046631,
+        "n_joints": 12,
+        "rms_px_oracle_vs_detector": 31.800491333007812,
+        "scale_detector_over_oracle": 0.8988324999809265,
+        "shift_px": 3.1698973178863525,
+        "rms_px_after_scale_and_shift": 9.54360580444336
+      },
+      {
+        "id": "downtown_walkDownhill_00/image_00000/p0",
+        "group": "downtown_walkDownhill_00",
+        "all_target_joints_in_front_of_camera": true,
+        "min_target_depth_m": 4.898855209350586,
+        "n_joints": 12,
+        "rms_px_oracle_vs_detector": 42.823612213134766,
+        "scale_detector_over_oracle": 0.882360577583313,
+        "shift_px": 2.1718528270721436,
+        "rms_px_after_scale_and_shift": 11.695171356201172
+      },
+      {
+        "id": "outdoors_crosscountry_00/image_00186/p0",
+        "group": "outdoors_crosscountry_00",
+        "all_target_joints_in_front_of_camera": false,
+        "min_target_depth_m": -0.5363705158233643
+      },
+      {
+        "id": "outdoors_parcours_00/image_00000/p0",
+        "group": "outdoors_parcours_00",
+        "all_target_joints_in_front_of_camera": true,
+        "min_target_depth_m": 6.44379997253418,
+        "n_joints": 12,
+        "rms_px_oracle_vs_detector": 28.812278747558594,
+        "scale_detector_over_oracle": 0.8932336568832397,
+        "shift_px": 6.636716842651367,
+        "rms_px_after_scale_and_shift": 6.372703552246094
+      },
+      {
+        "id": "courtyard_rangeOfMotions_01/image_00440/p1",
+        "group": "courtyard_rangeOfMotions_01",
+        "all_target_joints_in_front_of_camera": true,
+        "min_target_depth_m": 2.6928040981292725,
+        "n_joints": 12,
+        "rms_px_oracle_vs_detector": 49.523128509521484,
+        "scale_detector_over_oracle": 0.9016178250312805,
+        "shift_px": 1.4245973825454712,
+        "rms_px_after_scale_and_shift": 21.295244216918945
+      },
+      {
+        "id": "courtyard_basketball_01/image_00319/p0",
+        "group": "courtyard_basketball_01",
+        "all_target_joints_in_front_of_camera": true,
+        "min_target_depth_m": 2.8438732624053955,
+        "n_joints": 12,
+        "rms_px_oracle_vs_detector": 57.090065002441406,
+        "scale_detector_over_oracle": 0.8796793222427368,
+        "shift_px": 6.558158874511719,
+        "rms_px_after_scale_and_shift": 30.168607711791992
+      },
+      {
+        "id": "courtyard_dancing_00/image_00154/p1",
+        "group": "courtyard_dancing_00",
+        "all_target_joints_in_front_of_camera": true,
+        "min_target_depth_m": 3.0688483715057373,
+        "n_joints": 12,
+        "rms_px_oracle_vs_detector": 259.75299072265625,
+        "scale_detector_over_oracle": 0.7835079431533813,
+        "shift_px": 130.6260223388672,
+        "rms_px_after_scale_and_shift": 218.95166015625
+      },
+      {
+        "id": "outdoors_parcours_01/image_00439/p0",
+        "group": "outdoors_parcours_01",
+        "all_target_joints_in_front_of_camera": true,
+        "min_target_depth_m": 2.2269248962402344,
+        "n_joints": 12,
+        "rms_px_oracle_vs_detector": 49.765750885009766,
+        "scale_detector_over_oracle": 0.8912747502326965,
+        "shift_px": 10.132941246032715,
+        "rms_px_after_scale_and_shift": 20.849042892456055
+      },
+      {
+        "id": "outdoors_freestyle_01/image_00272/p0",
+        "group": "outdoors_freestyle_01",
+        "all_target_joints_in_front_of_camera": true,
+        "min_target_depth_m": 4.07015323638916,
+        "n_joints": 12,
+        "rms_px_oracle_vs_detector": 28.97432518005371,
+        "scale_detector_over_oracle": 0.8939273953437805,
+        "shift_px": 2.3032326698303223,
+        "rms_px_after_scale_and_shift": 9.358248710632324
+      },
+      {
+        "id": "courtyard_jumpBench_01/image_00000/p0",
+        "group": "courtyard_jumpBench_01",
+        "all_target_joints_in_front_of_camera": true,
+        "min_target_depth_m": 3.105983257293701,
+        "n_joints": 12,
+        "rms_px_oracle_vs_detector": 32.42828369140625,
+        "scale_detector_over_oracle": 0.9170491695404053,
+        "shift_px": 2.9957449436187744,
+        "rms_px_after_scale_and_shift": 17.44792938232422
+      },
+      {
+        "id": "courtyard_hug_00/image_00115/p1",
+        "group": "courtyard_hug_00",
+        "all_target_joints_in_front_of_camera": true,
+        "min_target_depth_m": 3.728893756866455,
+        "n_joints": 12,
+        "rms_px_oracle_vs_detector": 28.84881019592285,
+        "scale_detector_over_oracle": 0.909721851348877,
+        "shift_px": 1.4662631750106812,
+        "rms_px_after_scale_and_shift": 21.308218002319336
+      },
+      {
+        "id": "outdoors_golf_00/image_00340/p0",
+        "group": "outdoors_golf_00",
+        "all_target_joints_in_front_of_camera": true,
+        "min_target_depth_m": 3.9970526695251465,
+        "n_joints": 12,
+        "rms_px_oracle_vs_detector": 34.45650863647461,
+        "scale_detector_over_oracle": 0.9043011665344238,
+        "shift_px": 2.9501869678497314,
+        "rms_px_after_scale_and_shift": 9.87743091583252
+      },
+      {
+        "id": "downtown_walkDownhill_00/image_00291/p0",
+        "group": "downtown_walkDownhill_00",
+        "all_target_joints_in_front_of_camera": true,
+        "min_target_depth_m": 6.615534782409668,
+        "n_joints": 12,
+        "rms_px_oracle_vs_detector": 18.83219337463379,
+        "scale_detector_over_oracle": 0.8985918164253235,
+        "shift_px": 5.418704032897949,
+        "rms_px_after_scale_and_shift": 9.401930809020996
+      },
+      {
+        "id": "outdoors_crosscountry_00/image_00543/p0",
+        "group": "outdoors_crosscountry_00",
+        "all_target_joints_in_front_of_camera": false,
+        "min_target_depth_m": -0.43296384811401367
+      },
+      {
+        "id": "outdoors_parcours_00/image_00544/p0",
+        "group": "outdoors_parcours_00",
+        "all_target_joints_in_front_of_camera": true,
+        "min_target_depth_m": 3.2299628257751465,
+        "n_joints": 12,
+        "rms_px_oracle_vs_detector": 33.52510070800781,
+        "scale_detector_over_oracle": 0.9046719074249268,
+        "shift_px": 5.0130534172058105,
+        "rms_px_after_scale_and_shift": 11.283278465270996
+      },
+      {
+        "id": "courtyard_rangeOfMotions_01/image_00291/p1",
+        "group": "courtyard_rangeOfMotions_01",
+        "all_target_joints_in_front_of_camera": true,
+        "min_target_depth_m": 2.844388961791992,
+        "n_joints": 12,
+        "rms_px_oracle_vs_detector": 44.87152862548828,
+        "scale_detector_over_oracle": 0.8936499953269958,
+        "shift_px": 0.6151714324951172,
+        "rms_px_after_scale_and_shift": 15.526373863220215
+      },
+      {
+        "id": "courtyard_basketball_01/image_00000/p0",
+        "group": "courtyard_basketball_01",
+        "all_target_joints_in_front_of_camera": true,
+        "min_target_depth_m": 3.0978517532348633,
+        "n_joints": 12,
+        "rms_px_oracle_vs_detector": 36.11197280883789,
+        "scale_detector_over_oracle": 0.9010922312736511,
+        "shift_px": 4.546389579772949,
+        "rms_px_after_scale_and_shift": 16.99662208557129
+      },
+      {
+        "id": "courtyard_dancing_00/image_00344/p1",
+        "group": "courtyard_dancing_00",
+        "all_target_joints_in_front_of_camera": true,
+        "min_target_depth_m": 2.6601860523223877,
+        "n_joints": 11,
+        "rms_px_oracle_vs_detector": 42.643611907958984,
+        "scale_detector_over_oracle": 0.899286150932312,
+        "shift_px": 0.9845445156097412,
+        "rms_px_after_scale_and_shift": 18.670364379882812
+      },
+      {
+        "id": "outdoors_parcours_01/image_00000/p0",
+        "group": "outdoors_parcours_01",
+        "all_target_joints_in_front_of_camera": true,
+        "min_target_depth_m": 3.2629802227020264,
+        "n_joints": 12,
+        "rms_px_oracle_vs_detector": 34.93523406982422,
+        "scale_detector_over_oracle": 0.8969506621360779,
+        "shift_px": 7.1804890632629395,
+        "rms_px_after_scale_and_shift": 14.777036666870117
+      }
+    ]
+  },
+  "cpu_vs_cached_gpu_pa_mpjpe_E0": {
+    "cliff": {
+      "cpu_mean": 54.739859332497424,
+      "cached_gpu_mean": 54.739857879823084,
+      "mean_abs_per_image_diff_mm": 8.03367141126317e-06,
+      "max_abs_per_image_diff_mm": 3.1324682765898615e-05
+    },
+    "geometry_3": {
+      "cpu_mean": 68.39697630355732,
+      "cached_gpu_mean": 68.39707400061296,
+      "mean_abs_per_image_diff_mm": 0.00047739636748661047,
+      "max_abs_per_image_diff_mm": 0.008020695771975284
+    },
+    "pose_only": {
+      "cpu_mean": 53.45805627316292,
+      "cached_gpu_mean": 53.45805777200791,
+      "mean_abs_per_image_diff_mm": 8.8102534718198e-06,
+      "max_abs_per_image_diff_mm": 3.4113125380486053e-05
+    },
+    "pose_rfm_20x2": {
+      "cpu_mean": 75.59990239595396,
+      "cached_gpu_mean": 75.12166168439006,
+      "mean_abs_per_image_diff_mm": 11.239013040362273,
+      "max_abs_per_image_diff_mm": 60.90344979228598
+    },
+    "pose_rfm_50x2": {
+      "cpu_mean": 80.13154769905243,
+      "cached_gpu_mean": 81.19728642326085,
+      "mean_abs_per_image_diff_mm": 12.700803159149894,
+      "max_abs_per_image_diff_mm": 69.29824860051582
+    },
+    "pose_rfm_100x4": {
+      "cpu_mean": 87.34074652124644,
+      "cached_gpu_mean": 91.58062530895471,
+      "mean_abs_per_image_diff_mm": 18.06384013574922,
+      "max_abs_per_image_diff_mm": 67.60106526430056
+    },
+    "pose_rfm_100x20": {
+      "cpu_mean": 75.2284196966636,
+      "cached_gpu_mean": 86.35414418929521,
+      "mean_abs_per_image_diff_mm": 20.304649486373442,
+      "max_abs_per_image_diff_mm": 152.5292286876218
+    }
+  },
+  "dflow_seed_spread_pa_mpjpe": {
+    "E0|rfm_20x2": {
+      "k": 4,
+      "mean_within_image_sd_mm": 9.811213605630408,
+      "mean_within_image_range_mm": 21.846315335256296,
+      "per_seed_means_mm": [
+        75.59990239595396,
+        75.39360727405321,
+        80.20381554044624,
+        74.85768401506124
+      ]
+    },
+    "E0|rfm_50x2": {
+      "k": 4,
+      "mean_within_image_sd_mm": 10.752298982616525,
+      "mean_within_image_range_mm": 24.29730815168858,
+      "per_seed_means_mm": [
+        80.13154769905243,
+        83.30015479049938,
+        82.22072187741922,
+        76.94639633819496
+      ]
+    },
+    "E1_s0|rfm_20x2": {
+      "k": 4,
+      "mean_within_image_sd_mm": 8.146415808766927,
+      "mean_within_image_range_mm": 18.414089382371536,
+      "per_seed_means_mm": [
+        79.83094868379695,
+        81.16162052245872,
+        83.16577472955828,
+        82.45370502315419
+      ]
+    },
+    "E1_s0|rfm_50x2": {
+      "k": 4,
+      "mean_within_image_sd_mm": 12.103851872918375,
+      "mean_within_image_range_mm": 27.3327637910576,
+      "per_seed_means_mm": [
+        78.69625046495833,
+        85.40113594108982,
+        87.78227446914894,
+        85.44901911953075
+      ]
+    },
+    "E1_s10|rfm_20x2": {
+      "k": 4,
+      "mean_within_image_sd_mm": 8.767885554726005,
+      "mean_within_image_range_mm": 19.57133041223175,
+      "per_seed_means_mm": [
+        80.59928076714269,
+        81.55120499816321,
+        84.1432075147109,
+        82.34691899714824
+      ]
+    },
+    "E1_s10|rfm_50x2": {
+      "k": 4,
+      "mean_within_image_sd_mm": 13.337550078269024,
+      "mean_within_image_range_mm": 29.209661445514108,
+      "per_seed_means_mm": [
+        82.24342915876773,
+        85.2676495270014,
+        90.64051871584117,
+        85.94624102979283
+      ]
+    },
+    "E1_s20|rfm_20x2": {
+      "k": 4,
+      "mean_within_image_sd_mm": 8.960023369036566,
+      "mean_within_image_range_mm": 19.60973991026332,
+      "per_seed_means_mm": [
+        83.95573746076097,
+        82.61489579843649,
+        84.82370276084478,
+        84.20675597416569
+      ]
+    },
+    "E1_s20|rfm_50x2": {
+      "k": 4,
+      "mean_within_image_sd_mm": 12.021027061249905,
+      "mean_within_image_range_mm": 26.576954768952156,
+      "per_seed_means_mm": [
+        87.10459398015887,
+        87.83985072132313,
+        90.29977027769728,
+        88.18562600059656
+      ]
+    },
+    "E2_p0.3|rfm_20x2": {
+      "k": 4,
+      "mean_within_image_sd_mm": 8.187880238409395,
+      "mean_within_image_range_mm": 18.152382965488755,
+      "per_seed_means_mm": [
+        81.59682327027829,
+        80.90638960161202,
+        85.43478898353814,
+        86.34690300081789
+      ]
+    },
+    "E2_p0.3|rfm_50x2": {
+      "k": 4,
+      "mean_within_image_sd_mm": 12.790591783494932,
+      "mean_within_image_range_mm": 28.313054816800083,
+      "per_seed_means_mm": [
+        89.04742635400291,
+        91.75104216382299,
+        93.68970984382415,
+        95.66694872185967
+      ]
+    },
+    "E1_s5|rfm_20x2": {
+      "k": 4,
+      "mean_within_image_sd_mm": 8.28318319486554,
+      "mean_within_image_range_mm": 18.679270082316076,
+      "per_seed_means_mm": [
+        80.85016289552284,
+        81.78085893338023,
+        82.92602278570415,
+        82.55126618230244
+      ]
+    },
+    "E1_s5|rfm_50x2": {
+      "k": 4,
+      "mean_within_image_sd_mm": 11.170414775067261,
+      "mean_within_image_range_mm": 24.891759144021325,
+      "per_seed_means_mm": [
+        80.97536359963121,
+        84.8355130776234,
+        87.45372903206878,
+        86.26406332834465
+      ]
+    },
+    "E2_p0.6|rfm_20x2": {
+      "k": 4,
+      "mean_within_image_sd_mm": 9.072841916376465,
+      "mean_within_image_range_mm": 20.104651017625358,
+      "per_seed_means_mm": [
+        90.82466275648463,
+        90.01986918057439,
+        94.10805269672647,
+        90.38020321249215
+      ]
+    },
+    "E2_p0.6|rfm_50x2": {
+      "k": 4,
+      "mean_within_image_sd_mm": 12.808562065198169,
+      "mean_within_image_range_mm": 28.887701263862244,
+      "per_seed_means_mm": [
+        108.90922869509109,
+        107.4835592273819,
+        111.50813714727819,
+        112.6951837962547
+      ]
+    }
+  }
+}

@@ -1,0 +1,291 @@
+{
+  "n_images": 44,
+  "n_sequences": 11,
+  "note": "exploratory; not an OOD detector; n=44 has little power",
+  "distance_summary": {
+    "d1_deg": {
+      "min": 7.5859,
+      "median": 12.617049999999999,
+      "p90": 16.870459999999998,
+      "max": 19.2033
+    },
+    "d5_deg": {
+      "min": 7.7361,
+      "median": 12.832550000000001,
+      "p90": 17.0758,
+      "max": 19.4903
+    }
+  },
+  "correlations": [
+    {
+      "distance": "d1_deg",
+      "gain": "cached: cliff - full_native [pa_mpjpe mm]",
+      "n": 44,
+      "spearman_rho": 0.30641296687808317,
+      "ci95_lo": 0.04888473893061529,
+      "ci95_hi": 0.5726080545356058
+    },
+    {
+      "distance": "d1_deg",
+      "gain": "cached: cliff - geometry_3 [pa_mpjpe mm]",
+      "n": 44,
+      "spearman_rho": 0.19457127247542155,
+      "ci95_lo": -0.12752268824670127,
+      "ci95_hi": 0.47010944766856794
+    },
+    {
+      "distance": "d1_deg",
+      "gain": "P1 E0: (b) b_geom3_anchor0.01 - (d) d_rfm_100x20 [pa_mpjpe mm]",
+      "n": 44,
+      "spearman_rho": -0.04129668780831571,
+      "ci95_lo": -0.3244261840903947,
+      "ci95_hi": 0.2857616829027247
+    },
+    {
+      "distance": "d1_deg",
+      "gain": "P1 E0: (b) b_geom3_anchor0.01 - (d) d_rfm_100x20 [angle_all_deg deg]",
+      "n": 44,
+      "spearman_rho": -0.04510218463706835,
+      "ci95_lo": -0.44070720613802966,
+      "ci95_hi": 0.3037293013676106
+    },
+    {
+      "distance": "d1_deg",
+      "gain": "P1 E0: (c) c_pose_only - (d) d_rfm_100x20 [pa_mpjpe mm]",
+      "n": 44,
+      "spearman_rho": 0.13587033121916844,
+      "ci95_lo": -0.2818878086750004,
+      "ci95_hi": 0.5487883136946603
+    },
+    {
+      "distance": "d1_deg",
+      "gain": "P1 E0: (c) c_pose_only - (d) d_rfm_100x20 [angle_all_deg deg]",
+      "n": 44,
+      "spearman_rho": 0.014235377026074702,
+      "ci95_lo": -0.3612342256613176,
+      "ci95_hi": 0.39090677917199074
+    },
+    {
+      "distance": "d1_deg",
+      "gain": "P1 E0: (b) b_geom3_anchor0.01 - (d) d_rfm_100x4 [pa_mpjpe mm]",
+      "n": 44,
+      "spearman_rho": 0.19097956307258634,
+      "ci95_lo": -0.19190419077183576,
+      "ci95_hi": 0.5224926711640386
+    },
+    {
+      "distance": "d1_deg",
+      "gain": "P1 E0: (b) b_geom3_anchor0.01 - (d) d_rfm_100x4 [angle_all_deg deg]",
+      "n": 44,
+      "spearman_rho": 0.0792107117688513,
+      "ci95_lo": -0.30174104557285686,
+      "ci95_hi": 0.4171024734982332
+    },
+    {
+      "distance": "d1_deg",
+      "gain": "P1 E0: (c) c_pose_only - (d) d_rfm_100x4 [pa_mpjpe mm]",
+      "n": 44,
+      "spearman_rho": 0.39957716701902746,
+      "ci95_lo": 0.06550405239751692,
+      "ci95_hi": 0.6873148017496825
+    },
+    {
+      "distance": "d1_deg",
+      "gain": "P1 E0: (c) c_pose_only - (d) d_rfm_100x4 [angle_all_deg deg]",
+      "n": 44,
+      "spearman_rho": 0.18393234672304437,
+      "ci95_lo": -0.10907494556220135,
+      "ci95_hi": 0.4935796978681349
+    },
+    {
+      "distance": "d5_deg",
+      "gain": "cached: cliff - full_native [pa_mpjpe mm]",
+      "n": 44,
+      "spearman_rho": 0.35095137420718814,
+      "ci95_lo": 0.10313476353262405,
+      "ci95_hi": 0.5934768897485557
+    },
+    {
+      "distance": "d5_deg",
+      "gain": "cached: cliff - geometry_3 [pa_mpjpe mm]",
+      "n": 44,
+      "spearman_rho": 0.16654838690732077,
+      "ci95_lo": -0.16217738053732397,
+      "ci95_hi": 0.45787240905873405
+    },
+    {
+      "distance": "d5_deg",
+      "gain": "P1 E0: (b) b_geom3_anchor0.01 - (d) d_rfm_100x20 [pa_mpjpe mm]",
+      "n": 44,
+      "spearman_rho": -0.01832276250880902,
+      "ci95_lo": -0.3050500961793768,
+      "ci95_hi": 0.29871909769481586
+    },
+    {
+      "distance": "d5_deg",
+      "gain": "P1 E0: (b) b_geom3_anchor0.01 - (d) d_rfm_100x20 [angle_all_deg deg]",
+      "n": 44,
+      "spearman_rho": -0.021705426356589147,
+      "ci95_lo": -0.4250498294916068,
+      "ci95_hi": 0.3494457311773053
+    },
+    {
+      "distance": "d5_deg",
+      "gain": "P1 E0: (c) c_pose_only - (d) d_rfm_100x20 [pa_mpjpe mm]",
+      "n": 44,
+      "spearman_rho": 0.15137420718816066,
+      "ci95_lo": -0.27352576898811776,
+      "ci95_hi": 0.5528229311524234
+    },
+    {
+      "distance": "d5_deg",
+      "gain": "P1 E0: (c) c_pose_only - (d) d_rfm_100x20 [angle_all_deg deg]",
+      "n": 44,
+      "spearman_rho": 0.026638477801268497,
+      "ci95_lo": -0.3716031075270325,
+      "ci95_hi": 0.4190771835755609
+    },
+    {
+      "distance": "d5_deg",
+      "gain": "P1 E0: (b) b_geom3_anchor0.01 - (d) d_rfm_100x4 [pa_mpjpe mm]",
+      "n": 44,
+      "spearman_rho": 0.22381959126145173,
+      "ci95_lo": -0.1452455627800339,
+      "ci95_hi": 0.5267804154302669
+    },
+    {
+      "distance": "d5_deg",
+      "gain": "P1 E0: (b) b_geom3_anchor0.01 - (d) d_rfm_100x4 [angle_all_deg deg]",
+      "n": 44,
+      "spearman_rho": 0.0952783650458069,
+      "ci95_lo": -0.2818484543066026,
+      "ci95_hi": 0.4321105861769899
+    },
+    {
+      "distance": "d5_deg",
+      "gain": "P1 E0: (c) c_pose_only - (d) d_rfm_100x4 [pa_mpjpe mm]",
+      "n": 44,
+      "spearman_rho": 0.4198731501057082,
+      "ci95_lo": 0.09655651771851712,
+      "ci95_hi": 0.6888726216829831
+    },
+    {
+      "distance": "d5_deg",
+      "gain": "P1 E0: (c) c_pose_only - (d) d_rfm_100x4 [angle_all_deg deg]",
+      "n": 44,
+      "spearman_rho": 0.195630725863284,
+      "ci95_lo": -0.09601510659325142,
+      "ci95_hi": 0.5126325002040607
+    }
+  ],
+  "above_p90": {
+    "d1_threshold_deg": 16.870459999999998,
+    "n": 5,
+    "cases": [
+      {
+        "id": "courtyard_hug_00/image_00227/p1",
+        "d1_deg": 18.3065,
+        "gains": {
+          "cached: cliff - full_native [pa_mpjpe mm]": -4.030834154513656,
+          "cached: cliff - geometry_3 [pa_mpjpe mm]": -21.03730348307309,
+          "P1 E0: (b) b_geom3_anchor0.01 - (d) d_rfm_100x20 [pa_mpjpe mm]": 49.181369692231385,
+          "P1 E0: (b) b_geom3_anchor0.01 - (d) d_rfm_100x20 [angle_all_deg deg]": 5.40999056096237,
+          "P1 E0: (c) c_pose_only - (d) d_rfm_100x20 [pa_mpjpe mm]": 33.4039299597396,
+          "P1 E0: (c) c_pose_only - (d) d_rfm_100x20 [angle_all_deg deg]": 0.4747944062824345,
+          "P1 E0: (b) b_geom3_anchor0.01 - (d) d_rfm_100x4 [pa_mpjpe mm]": 31.011256711932703,
+          "P1 E0: (b) b_geom3_anchor0.01 - (d) d_rfm_100x4 [angle_all_deg deg]": 6.9167253784170555,
+          "P1 E0: (c) c_pose_only - (d) d_rfm_100x4 [pa_mpjpe mm]": 15.233816979440917,
+          "P1 E0: (c) c_pose_only - (d) d_rfm_100x4 [angle_all_deg deg]": 1.9815292237371196
+        }
+      },
+      {
+        "id": "outdoors_parcours_00/image_01100/p0",
+        "d1_deg": 19.2033,
+        "gains": {
+          "cached: cliff - full_native [pa_mpjpe mm]": 38.180138214531155,
+          "cached: cliff - geometry_3 [pa_mpjpe mm]": 0.0,
+          "P1 E0: (b) b_geom3_anchor0.01 - (d) d_rfm_100x20 [pa_mpjpe mm]": -35.71166234640268,
+          "P1 E0: (b) b_geom3_anchor0.01 - (d) d_rfm_100x20 [angle_all_deg deg]": -7.012507634766941,
+          "P1 E0: (c) c_pose_only - (d) d_rfm_100x20 [pa_mpjpe mm]": -26.532990794385128,
+          "P1 E0: (c) c_pose_only - (d) d_rfm_100x20 [angle_all_deg deg]": -11.23770569952503,
+          "P1 E0: (b) b_geom3_anchor0.01 - (d) d_rfm_100x4 [pa_mpjpe mm]": -81.80516002982719,
+          "P1 E0: (b) b_geom3_anchor0.01 - (d) d_rfm_100x4 [angle_all_deg deg]": -15.696500797470641,
+          "P1 E0: (c) c_pose_only - (d) d_rfm_100x4 [pa_mpjpe mm]": -72.62648847780964,
+          "P1 E0: (c) c_pose_only - (d) d_rfm_100x4 [angle_all_deg deg]": -19.92169886222873
+        }
+      },
+      {
+        "id": "courtyard_basketball_01/image_00319/p0",
+        "d1_deg": 17.1842,
+        "gains": {
+          "cached: cliff - full_native [pa_mpjpe mm]": 27.799126099204045,
+          "cached: cliff - geometry_3 [pa_mpjpe mm]": -31.64978186591226,
+          "P1 E0: (b) b_geom3_anchor0.01 - (d) d_rfm_100x20 [pa_mpjpe mm]": 33.56724736515103,
+          "P1 E0: (b) b_geom3_anchor0.01 - (d) d_rfm_100x20 [angle_all_deg deg]": 2.560327865959092,
+          "P1 E0: (c) c_pose_only - (d) d_rfm_100x20 [pa_mpjpe mm]": 2.9577419462103336,
+          "P1 E0: (c) c_pose_only - (d) d_rfm_100x20 [angle_all_deg deg]": -2.0632224626398887,
+          "P1 E0: (b) b_geom3_anchor0.01 - (d) d_rfm_100x4 [pa_mpjpe mm]": 31.967046984661934,
+          "P1 E0: (b) b_geom3_anchor0.01 - (d) d_rfm_100x4 [angle_all_deg deg]": 1.0829255359038577,
+          "P1 E0: (c) c_pose_only - (d) d_rfm_100x4 [pa_mpjpe mm]": 1.3575415657212346,
+          "P1 E0: (c) c_pose_only - (d) d_rfm_100x4 [angle_all_deg deg]": -3.540624792695123
+        }
+      },
+      {
+        "id": "outdoors_parcours_01/image_00439/p0",
+        "d1_deg": 18.6634,
+        "gains": {
+          "cached: cliff - full_native [pa_mpjpe mm]": 27.183616057530365,
+          "cached: cliff - geometry_3 [pa_mpjpe mm]": 0.0,
+          "P1 E0: (b) b_geom3_anchor0.01 - (d) d_rfm_100x20 [pa_mpjpe mm]": -89.97179892114363,
+          "P1 E0: (b) b_geom3_anchor0.01 - (d) d_rfm_100x20 [angle_all_deg deg]": -10.495055302793755,
+          "P1 E0: (c) c_pose_only - (d) d_rfm_100x20 [pa_mpjpe mm]": -84.74823778978012,
+          "P1 E0: (c) c_pose_only - (d) d_rfm_100x20 [angle_all_deg deg]": -18.017071454738037,
+          "P1 E0: (b) b_geom3_anchor0.01 - (d) d_rfm_100x4 [pa_mpjpe mm]": -3.6722132008988098,
+          "P1 E0: (b) b_geom3_anchor0.01 - (d) d_rfm_100x4 [angle_all_deg deg]": 2.597994676508545,
+          "P1 E0: (c) c_pose_only - (d) d_rfm_100x4 [pa_mpjpe mm]": 1.5513479304647007,
+          "P1 E0: (c) c_pose_only - (d) d_rfm_100x4 [angle_all_deg deg]": -4.924021475435737
+        }
+      },
+      {
+        "id": "courtyard_hug_00/image_00115/p1",
+        "d1_deg": 16.895,
+        "gains": {
+          "cached: cliff - full_native [pa_mpjpe mm]": 23.02113259066231,
+          "cached: cliff - geometry_3 [pa_mpjpe mm]": 7.781585743498297,
+          "P1 E0: (b) b_geom3_anchor0.01 - (d) d_rfm_100x20 [pa_mpjpe mm]": 5.723345535702599,
+          "P1 E0: (b) b_geom3_anchor0.01 - (d) d_rfm_100x20 [angle_all_deg deg]": 4.033746773795407,
+          "P1 E0: (c) c_pose_only - (d) d_rfm_100x20 [pa_mpjpe mm]": 4.94512492704866,
+          "P1 E0: (c) c_pose_only - (d) d_rfm_100x20 [angle_all_deg deg]": -5.048398762584021,
+          "P1 E0: (b) b_geom3_anchor0.01 - (d) d_rfm_100x4 [pa_mpjpe mm]": 5.768348455985638,
+          "P1 E0: (b) b_geom3_anchor0.01 - (d) d_rfm_100x4 [angle_all_deg deg]": 0.8861224823148177,
+          "P1 E0: (c) c_pose_only - (d) d_rfm_100x4 [pa_mpjpe mm]": 4.990127847331699,
+          "P1 E0: (c) c_pose_only - (d) d_rfm_100x4 [angle_all_deg deg]": -8.19602305406461
+        }
+      }
+    ],
+    "mean_gain_above": {
+      "cached: cliff - full_native [pa_mpjpe mm]": 22.430635761482847,
+      "cached: cliff - geometry_3 [pa_mpjpe mm]": -8.98109992109741,
+      "P1 E0: (b) b_geom3_anchor0.01 - (d) d_rfm_100x20 [pa_mpjpe mm]": -7.442299734892259,
+      "P1 E0: (b) b_geom3_anchor0.01 - (d) d_rfm_100x20 [angle_all_deg deg]": -1.1006995473687653,
+      "P1 E0: (c) c_pose_only - (d) d_rfm_100x20 [pa_mpjpe mm]": -13.994886350233333,
+      "P1 E0: (c) c_pose_only - (d) d_rfm_100x20 [angle_all_deg deg]": -7.178320794640908,
+      "P1 E0: (b) b_geom3_anchor0.01 - (d) d_rfm_100x4 [pa_mpjpe mm]": -3.3461442156291454,
+      "P1 E0: (b) b_geom3_anchor0.01 - (d) d_rfm_100x4 [angle_all_deg deg]": -0.842546544865273,
+      "P1 E0: (c) c_pose_only - (d) d_rfm_100x4 [pa_mpjpe mm]": -9.89873083097022,
+      "P1 E0: (c) c_pose_only - (d) d_rfm_100x4 [angle_all_deg deg]": -6.920167792137417
+    },
+    "mean_gain_rest": {
+      "cached: cliff - full_native [pa_mpjpe mm]": -1.1241749782129,
+      "cached: cliff - geometry_3 [pa_mpjpe mm]": -14.256718197673521,
+      "P1 E0: (b) b_geom3_anchor0.01 - (d) d_rfm_100x20 [pa_mpjpe mm]": -6.753128477492682,
+      "P1 E0: (b) b_geom3_anchor0.01 - (d) d_rfm_100x20 [angle_all_deg deg]": 0.5053854771073611,
+      "P1 E0: (c) c_pose_only - (d) d_rfm_100x20 [pa_mpjpe mm]": -22.76721945853494,
+      "P1 E0: (c) c_pose_only - (d) d_rfm_100x20 [angle_all_deg deg]": -6.729301524380335,
+      "P1 E0: (b) b_geom3_anchor0.01 - (d) d_rfm_100x4 [pa_mpjpe mm]": -20.943465858978872,
+      "P1 E0: (b) b_geom3_anchor0.01 - (d) d_rfm_100x4 [angle_all_deg deg]": -1.4409668162451135,
+      "P1 E0: (c) c_pose_only - (d) d_rfm_100x4 [pa_mpjpe mm]": -36.95755684002113,
+      "P1 E0: (c) c_pose_only - (d) d_rfm_100x4 [angle_all_deg deg]": -8.675653817732808
+    }
+  }
+}
