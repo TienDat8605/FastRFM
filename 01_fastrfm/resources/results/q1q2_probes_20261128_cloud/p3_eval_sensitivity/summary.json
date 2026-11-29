@@ -1,0 +1,1463 @@
+{
+  "headline": "pa_mpjpe: Procrustes with scale, SMPL 22 joints, gendered cached target, mean of per-image means, 44 images",
+  "arms": [
+    "cliff",
+    "geometry_3",
+    "pose_only",
+    "one_step",
+    "pose_rfm_20x2",
+    "pose_rfm_50x2",
+    "pose_rfm_100x4",
+    "pose_rfm_100x20",
+    "geometry_1",
+    "geometry_2"
+  ],
+  "full_native_included": false,
+  "settings": {
+    "headline_pa_scale_j22_gendered": {
+      "cliff": 54.739864792761225,
+      "geometry_3": 68.3969811751822,
+      "pose_only": 53.458060257169905,
+      "one_step": 53.76951400944261,
+      "pose_rfm_20x2": 75.5999075873699,
+      "pose_rfm_50x2": 80.13154537174196,
+      "pose_rfm_100x4": 87.34074418539991,
+      "pose_rfm_100x20": 75.22843905010272,
+      "geometry_1": 81.15628112272044,
+      "geometry_2": 73.67000433827555
+    },
+    "align_none_camera": {
+      "cliff": 872.3249844003843,
+      "geometry_3": 889.6218974357599,
+      "pose_only": 876.4491563556138,
+      "one_step": 877.1650093218515,
+      "pose_rfm_20x2": 883.9769701273955,
+      "pose_rfm_50x2": 887.7159949413169,
+      "pose_rfm_100x4": 883.4959212041376,
+      "pose_rfm_100x20": 877.135286386992,
+      "geometry_1": 896.0248882974328,
+      "geometry_2": 893.2448629957963
+    },
+    "align_pelvis": {
+      "cliff": 92.40544950894838,
+      "geometry_3": 108.53986790245058,
+      "pose_only": 82.45995452265855,
+      "one_step": 82.31248188734415,
+      "pose_rfm_20x2": 109.50567967860435,
+      "pose_rfm_50x2": 121.35077069615687,
+      "pose_rfm_100x4": 125.21894451796278,
+      "pose_rfm_100x20": 111.80576097168472,
+      "geometry_1": 120.42790896472512,
+      "geometry_2": 112.11339004924875
+    },
+    "align_pa_noscale": {
+      "cliff": 59.13776221748555,
+      "geometry_3": 70.95882082838254,
+      "pose_only": 56.90320314321185,
+      "one_step": 57.08721371950117,
+      "pose_rfm_20x2": 79.67552807779997,
+      "pose_rfm_50x2": 82.80799360051122,
+      "pose_rfm_100x4": 89.55453846358391,
+      "pose_rfm_100x20": 77.72495917355829,
+      "geometry_1": 83.87171581616104,
+      "geometry_2": 76.07549443752197
+    },
+    "joints_smpl24": {
+      "cliff": 61.878104636740865,
+      "geometry_3": 75.043476556613,
+      "pose_only": 60.4520776681491,
+      "one_step": 60.78116218853523,
+      "pose_rfm_20x2": 84.46985577985096,
+      "pose_rfm_50x2": 85.6444420593538,
+      "pose_rfm_100x4": 93.5599971787809,
+      "pose_rfm_100x20": 85.2025367015356,
+      "geometry_1": 88.6752505039723,
+      "geometry_2": 80.41262320694199
+    },
+    "joints_detector12": {
+      "cliff": 63.569791034143734,
+      "geometry_3": 79.04023300940376,
+      "pose_only": 62.72980012162318,
+      "one_step": 63.0749182766122,
+      "pose_rfm_20x2": 90.10857756884704,
+      "pose_rfm_50x2": 91.75023492555556,
+      "pose_rfm_100x4": 98.81326201321903,
+      "pose_rfm_100x20": 88.68633579402285,
+      "geometry_1": 95.54919023062592,
+      "geometry_2": 85.10479176230875
+    },
+    "gt_neutral_smpl": {
+      "cliff": 56.72924253835547,
+      "geometry_3": 70.57962233880501,
+      "pose_only": 55.24150527029924,
+      "one_step": 55.39503370373212,
+      "pose_rfm_20x2": 78.3117207362184,
+      "pose_rfm_50x2": 82.89757830079363,
+      "pose_rfm_100x4": 90.37556386544044,
+      "pose_rfm_100x20": 77.72100728401098,
+      "geometry_1": 83.66361753781571,
+      "geometry_2": 75.79038896258875
+    },
+    "reduction_pooled_over_joints_mean": {
+      "cliff": 54.73986479276123,
+      "geometry_3": 68.39698117518222,
+      "pose_only": 53.45806025716992,
+      "one_step": 53.76951400944261,
+      "pose_rfm_20x2": 75.59990758736991,
+      "pose_rfm_50x2": 80.13154537174196,
+      "pose_rfm_100x4": 87.34074418539991,
+      "pose_rfm_100x20": 75.22843905010271,
+      "geometry_1": 81.15628112272046,
+      "geometry_2": 73.67000433827556
+    },
+    "reduction_median_of_image_means": {
+      "cliff": 41.476794133758894,
+      "geometry_3": 60.60178948511849,
+      "pose_only": 46.40133069414114,
+      "one_step": 46.89964761523699,
+      "pose_rfm_20x2": 65.44419506010182,
+      "pose_rfm_50x2": 66.7073063942775,
+      "pose_rfm_100x4": 77.6304311042986,
+      "pose_rfm_100x20": 65.43111339748278,
+      "geometry_1": 71.44059398561896,
+      "geometry_2": 64.58895073461548
+    },
+    "reduction_pooled_over_joints_median": {
+      "cliff": 39.43722717895676,
+      "geometry_3": 51.217464027303805,
+      "pose_only": 36.36538772237775,
+      "one_step": 36.72376737944559,
+      "pose_rfm_20x2": 54.15858151158865,
+      "pose_rfm_50x2": 60.911187312459106,
+      "pose_rfm_100x4": 63.67657072167356,
+      "pose_rfm_100x20": 55.57585375345033,
+      "geometry_1": 59.63510049652832,
+      "geometry_2": 53.88716382689908
+    },
+    "loso_drop_courtyard_basketball_01": {
+      "cliff": 54.32073070731006,
+      "geometry_3": 67.90756133716317,
+      "pose_only": 53.503714813355245,
+      "one_step": 53.81637414666367,
+      "pose_rfm_20x2": 75.93769999315998,
+      "pose_rfm_50x2": 80.84876201219734,
+      "pose_rfm_100x4": 88.71954987129519,
+      "pose_rfm_100x20": 75.26355698865234,
+      "geometry_1": 80.49561201331164,
+      "geometry_2": 72.81545652414471
+    },
+    "loso_drop_courtyard_dancing_00": {
+      "cliff": 52.734790927765005,
+      "geometry_3": 65.75704654755592,
+      "pose_only": 50.633882863442736,
+      "one_step": 50.967431944638015,
+      "pose_rfm_20x2": 73.21282993874561,
+      "pose_rfm_50x2": 76.70245072894006,
+      "pose_rfm_100x4": 84.66531974436991,
+      "pose_rfm_100x20": 72.11584185565307,
+      "geometry_1": 78.7728219502316,
+      "geometry_2": 69.73880427244897
+    },
+    "loso_drop_courtyard_hug_00": {
+      "cliff": 50.04266010939078,
+      "geometry_3": 63.993675260405894,
+      "pose_only": 48.71431188372783,
+      "one_step": 49.08600212835005,
+      "pose_rfm_20x2": 72.02226874299693,
+      "pose_rfm_50x2": 76.02137817440982,
+      "pose_rfm_100x4": 84.25262192713183,
+      "pose_rfm_100x20": 72.96292619099484,
+      "geometry_1": 77.56165857427504,
+      "geometry_2": 69.73746705289754
+    },
+    "loso_drop_courtyard_jumpBench_01": {
+      "cliff": 56.43601215462098,
+      "geometry_3": 71.07350308576648,
+      "pose_only": 55.52820548515924,
+      "one_step": 55.88947699507901,
+      "pose_rfm_20x2": 78.13546107936365,
+      "pose_rfm_50x2": 83.1993748315498,
+      "pose_rfm_100x4": 90.38453650095603,
+      "pose_rfm_100x20": 78.41837735075477,
+      "geometry_1": 83.32010455586726,
+      "geometry_2": 75.51472159768579
+    },
+    "loso_drop_courtyard_rangeOfMotions_01": {
+      "cliff": 54.155787266403294,
+      "geometry_3": 68.28867417215699,
+      "pose_only": 52.788543559079656,
+      "one_step": 52.99960351013863,
+      "pose_rfm_20x2": 76.92405846022788,
+      "pose_rfm_50x2": 80.9104600384527,
+      "pose_rfm_100x4": 89.1531659448268,
+      "pose_rfm_100x20": 75.39919693756033,
+      "geometry_1": 81.34141041994462,
+      "geometry_2": 73.88182981786852
+    },
+    "loso_drop_downtown_walkDownhill_00": {
+      "cliff": 56.38697620249076,
+      "geometry_3": 67.34413918773082,
+      "pose_only": 54.83676158785033,
+      "one_step": 55.065862235880125,
+      "pose_rfm_20x2": 76.02263510218481,
+      "pose_rfm_50x2": 80.2222834396371,
+      "pose_rfm_100x4": 86.72578190964806,
+      "pose_rfm_100x20": 75.738892143351,
+      "geometry_1": 79.25241733795829,
+      "geometry_2": 72.8172141773299
+    },
+    "loso_drop_outdoors_crosscountry_00": {
+      "cliff": 54.06829118662896,
+      "geometry_3": 68.6902782898078,
+      "pose_only": 53.010963785902504,
+      "one_step": 53.30929140517651,
+      "pose_rfm_20x2": 76.26095957384297,
+      "pose_rfm_50x2": 80.68362363329831,
+      "pose_rfm_100x4": 87.4612363401015,
+      "pose_rfm_100x20": 76.73930119311512,
+      "geometry_1": 80.50490266172817,
+      "geometry_2": 74.36069239275514
+    },
+    "loso_drop_outdoors_freestyle_01": {
+      "cliff": 56.95970588459439,
+      "geometry_3": 69.63525023152675,
+      "pose_only": 55.82919835828692,
+      "one_step": 56.147621463865654,
+      "pose_rfm_20x2": 76.7036907878055,
+      "pose_rfm_50x2": 81.72872064755515,
+      "pose_rfm_100x4": 86.47399781772597,
+      "pose_rfm_100x20": 76.2701555933788,
+      "geometry_1": 81.2151072609425,
+      "geometry_2": 74.75165548602828
+    },
+    "loso_drop_outdoors_golf_00": {
+      "cliff": 56.40233386531114,
+      "geometry_3": 70.41652281295801,
+      "pose_only": 54.87790758130059,
+      "one_step": 55.24489131701787,
+      "pose_rfm_20x2": 76.60463972215283,
+      "pose_rfm_50x2": 80.37218915836145,
+      "pose_rfm_100x4": 89.72680784646738,
+      "pose_rfm_100x20": 76.94249781256667,
+      "geometry_1": 83.86167785878571,
+      "geometry_2": 76.07938067422776
+    },
+    "loso_drop_outdoors_parcours_00": {
+      "cliff": 55.48809137582193,
+      "geometry_3": 70.25996386467678,
+      "pose_only": 54.32701660688252,
+      "one_step": 54.658315735055815,
+      "pose_rfm_20x2": 74.24256278759097,
+      "pose_rfm_50x2": 80.34516012886884,
+      "pose_rfm_100x4": 85.8560016082243,
+      "pose_rfm_100x20": 74.36993985264508,
+      "geometry_1": 83.74724572457232,
+      "geometry_2": 75.88075587146186
+    },
+    "loso_drop_outdoors_parcours_01": {
+      "cliff": 55.143133040036176,
+      "geometry_3": 69.00017813725579,
+      "pose_only": 53.98815630388153,
+      "one_step": 54.27978322200333,
+      "pose_rfm_20x2": 75.53217727299771,
+      "pose_rfm_50x2": 80.41259629589112,
+      "pose_rfm_100x4": 87.32916652865208,
+      "pose_rfm_100x20": 73.29214363245796,
+      "geometry_1": 82.64613399230778,
+      "geometry_2": 74.79206985418264
+    }
+  },
+  "spread_mm": {
+    "cliff": {
+      "alignment": 817.5851196076231,
+      "joint_set": 8.829926241382509,
+      "gt_body_model": 1.989377745594247,
+      "reduction": 15.302637613804471,
+      "subset_loso": 6.917045775203611,
+      "all_settings": 832.8877572214276,
+      "all_settings_excluding_alignment_none_and_pelvis": 24.132563855186973
+    },
+    "geometry_3": {
+      "alignment": 821.2249162605777,
+      "joint_set": 10.643251834221559,
+      "gt_body_model": 2.1826411636228045,
+      "reduction": 17.179517147878414,
+      "subset_loso": 7.0798278253605815,
+      "all_settings": 838.4044334084562,
+      "all_settings_excluding_alignment_none_and_pelvis": 27.82276898209996
+    },
+    "pose_only": {
+      "alignment": 822.9910960984439,
+      "joint_set": 9.271739864453274,
+      "gt_body_model": 1.783445013129338,
+      "reduction": 17.09267253479217,
+      "subset_loso": 7.114886474559086,
+      "all_settings": 840.0837686332361,
+      "all_settings_excluding_alignment_none_and_pelvis": 26.36441239924543
+    },
+    "one_step": {
+      "alignment": 823.3954953124089,
+      "joint_set": 9.305404267169592,
+      "gt_body_model": 1.6255196942895083,
+      "reduction": 17.04574662999702,
+      "subset_loso": 7.061619335515601,
+      "all_settings": 840.4412419424059,
+      "all_settings_excluding_alignment_none_and_pelvis": 26.35115089716661
+    },
+    "pose_rfm_20x2": {
+      "alignment": 808.3770625400256,
+      "joint_set": 14.50866998147714,
+      "gt_body_model": 2.711813148848506,
+      "reduction": 21.441326075781262,
+      "subset_loso": 6.113192336366723,
+      "all_settings": 829.8183886158068,
+      "all_settings_excluding_alignment_none_and_pelvis": 35.94999605725839
+    },
+    "pose_rfm_50x2": {
+      "alignment": 807.584449569575,
+      "joint_set": 11.618689553813596,
+      "gt_body_model": 2.7660329290516614,
+      "reduction": 19.22035805928286,
+      "subset_loso": 7.177996657139985,
+      "all_settings": 826.8048076288578,
+      "all_settings_excluding_alignment_none_and_pelvis": 30.839047613096454
+    },
+    "pose_rfm_100x4": {
+      "alignment": 796.1551770187377,
+      "joint_set": 11.472517827819118,
+      "gt_body_model": 3.0348196800405276,
+      "reduction": 23.66417346372635,
+      "subset_loso": 6.131914573824204,
+      "all_settings": 819.8193504824641,
+      "all_settings_excluding_alignment_none_and_pelvis": 35.13669129154547
+    },
+    "pose_rfm_100x20": {
+      "alignment": 801.9068473368893,
+      "joint_set": 13.45789674392013,
+      "gt_body_model": 2.4925682339082584,
+      "reduction": 19.65258529665239,
+      "subset_loso": 6.302535495101694,
+      "all_settings": 821.5594326335416,
+      "all_settings_excluding_alignment_none_and_pelvis": 33.11048204057252
+    },
+    "geometry_1": {
+      "alignment": 814.8686071747123,
+      "joint_set": 14.392909107905481,
+      "gt_body_model": 2.507336415095267,
+      "reduction": 21.52118062619214,
+      "subset_loso": 6.300019284510668,
+      "all_settings": 836.3897878009044,
+      "all_settings_excluding_alignment_none_and_pelvis": 35.91408973409761
+    },
+    "geometry_2": {
+      "alignment": 819.5748586575207,
+      "joint_set": 11.434787424033203,
+      "gt_body_model": 2.1203846243132034,
+      "reduction": 19.782840511376484,
+      "subset_loso": 6.341913621330221,
+      "all_settings": 839.3576991688973,
+      "all_settings_excluding_alignment_none_and_pelvis": 31.217627935409674
+    }
+  },
+  "pairs": [
+    {
+      "a": "cliff",
+      "b": "geometry_3",
+      "headline_gap_mm": -13.657116382420993,
+      "ci95_lo": -20.357406249095877,
+      "ci95_hi": -8.111204445832314,
+      "minimal_detectable_difference_mm": 6.123100901631782,
+      "gap_range_across_settings_mm": [
+        -19.124995351359594,
+        -10.95716298524006
+      ],
+      "ranking_flips": [],
+      "n_flips": 0,
+      "gap_below_mdd": false,
+      "gap_below_smaller_arm_spread": true,
+      "resolvable": false
+    },
+    {
+      "a": "cliff",
+      "b": "pose_only",
+      "headline_gap_mm": 1.2818045355913101,
+      "ci95_lo": -0.8202542693244889,
+      "ci95_hi": 3.159298325980117,
+      "minimal_detectable_difference_mm": 1.9897762976523028,
+      "gap_range_across_settings_mm": [
+        -4.9245365603822435,
+        9.94549498628983
+      ],
+      "ranking_flips": [
+        "align_none_camera",
+        "reduction_median_of_image_means"
+      ],
+      "n_flips": 2,
+      "gap_below_mdd": true,
+      "gap_below_smaller_arm_spread": true,
+      "resolvable": false
+    },
+    {
+      "a": "cliff",
+      "b": "one_step",
+      "headline_gap_mm": 0.9703507833186209,
+      "ci95_lo": -1.1547204610197939,
+      "ci95_hi": 2.898250389925328,
+      "minimal_detectable_difference_mm": 2.026485425472561,
+      "gap_range_across_settings_mm": [
+        -5.422853481478093,
+        10.092967621604231
+      ],
+      "ranking_flips": [
+        "align_none_camera",
+        "reduction_median_of_image_means"
+      ],
+      "n_flips": 2,
+      "gap_below_mdd": true,
+      "gap_below_smaller_arm_spread": true,
+      "resolvable": false
+    },
+    {
+      "a": "cliff",
+      "b": "pose_rfm_20x2",
+      "headline_gap_mm": -20.860042794608667,
+      "ci95_lo": -27.86322910913114,
+      "ci95_hi": -13.906815954702033,
+      "minimal_detectable_difference_mm": 6.978206577214554,
+      "gap_range_across_settings_mm": [
+        -26.538786534703306,
+        -11.651985727011152
+      ],
+      "ranking_flips": [],
+      "n_flips": 0,
+      "gap_below_mdd": false,
+      "gap_below_smaller_arm_spread": true,
+      "resolvable": false
+    },
+    {
+      "a": "cliff",
+      "b": "pose_rfm_50x2",
+      "headline_gap_mm": -25.391680578980743,
+      "ci95_lo": -32.06383156728111,
+      "ci95_hi": -18.79980312262662,
+      "minimal_detectable_difference_mm": 6.632014222327246,
+      "gap_range_across_settings_mm": [
+        -28.945321187208492,
+        -15.391010540932598
+      ],
+      "ranking_flips": [],
+      "n_flips": 0,
+      "gap_below_mdd": false,
+      "gap_below_smaller_arm_spread": false,
+      "resolvable": true
+    },
+    {
+      "a": "cliff",
+      "b": "pose_rfm_100x4",
+      "headline_gap_mm": -32.60087939263869,
+      "ci95_lo": -43.369937895384034,
+      "ci95_hi": -22.516988838715577,
+      "minimal_detectable_difference_mm": 10.426474528334229,
+      "gap_range_across_settings_mm": [
+        -36.1536369705397,
+        -11.170936803753307
+      ],
+      "ranking_flips": [],
+      "n_flips": 0,
+      "gap_below_mdd": false,
+      "gap_below_smaller_arm_spread": false,
+      "resolvable": true
+    },
+    {
+      "a": "cliff",
+      "b": "pose_rfm_100x20",
+      "headline_gap_mm": -20.488574257341494,
+      "ci95_lo": -29.36475285087785,
+      "ci95_hi": -11.649392684602311,
+      "minimal_detectable_difference_mm": 8.857680083137769,
+      "gap_range_across_settings_mm": [
+        -25.11654475987912,
+        -4.810301986607669
+      ],
+      "ranking_flips": [],
+      "n_flips": 0,
+      "gap_below_mdd": false,
+      "gap_below_smaller_arm_spread": true,
+      "resolvable": false
+    },
+    {
+      "a": "cliff",
+      "b": "geometry_1",
+      "headline_gap_mm": -26.416416329959226,
+      "ci95_lo": -35.85881762235527,
+      "ci95_hi": -18.524235441616383,
+      "minimal_detectable_difference_mm": 8.667291090369442,
+      "gap_range_across_settings_mm": [
+        -31.97939919648219,
+        -20.197873317571556
+      ],
+      "ranking_flips": [],
+      "n_flips": 0,
+      "gap_below_mdd": false,
+      "gap_below_smaller_arm_spread": false,
+      "resolvable": true
+    },
+    {
+      "a": "cliff",
+      "b": "geometry_2",
+      "headline_gap_mm": -18.930139545514326,
+      "ci95_lo": -26.650569951348142,
+      "ci95_hi": -11.929662482147736,
+      "minimal_detectable_difference_mm": 7.3604537346002035,
+      "gap_range_across_settings_mm": [
+        -23.112156600856586,
+        -14.449936647942316
+      ],
+      "ranking_flips": [],
+      "n_flips": 0,
+      "gap_below_mdd": false,
+      "gap_below_smaller_arm_spread": true,
+      "resolvable": false
+    },
+    {
+      "a": "geometry_3",
+      "b": "pose_only",
+      "headline_gap_mm": 14.938920918012304,
+      "ci95_lo": 9.970715803048499,
+      "ci95_hi": 21.090967755638673,
+      "minimal_detectable_difference_mm": 5.560125976295087,
+      "gap_range_across_settings_mm": [
+        12.507377599880485,
+        26.079913379792032
+      ],
+      "ranking_flips": [],
+      "n_flips": 0,
+      "gap_below_mdd": false,
+      "gap_below_smaller_arm_spread": true,
+      "resolvable": false
+    },
+    {
+      "a": "geometry_3",
+      "b": "one_step",
+      "headline_gap_mm": 14.627467165739613,
+      "ci95_lo": 9.736288679476553,
+      "ci95_hi": 20.660247256179012,
+      "minimal_detectable_difference_mm": 5.4619792883512295,
+      "gap_range_across_settings_mm": [
+        12.278276951850692,
+        26.227386015106433
+      ],
+      "ranking_flips": [],
+      "n_flips": 0,
+      "gap_below_mdd": false,
+      "gap_below_smaller_arm_spread": true,
+      "resolvable": false
+    },
+    {
+      "a": "geometry_3",
+      "b": "pose_rfm_20x2",
+      "headline_gap_mm": -7.202926412187677,
+      "ci95_lo": -15.369872724744129,
+      "ci95_hi": -0.4125304922974505,
+      "minimal_detectable_difference_mm": 7.478671116223339,
+      "gap_range_across_settings_mm": [
+        -11.068344559443275,
+        5.644927308364458
+      ],
+      "ranking_flips": [
+        "align_none_camera"
+      ],
+      "n_flips": 1,
+      "gap_below_mdd": true,
+      "gap_below_smaller_arm_spread": true,
+      "resolvable": false
+    },
+    {
+      "a": "geometry_3",
+      "b": "pose_rfm_50x2",
+      "headline_gap_mm": -11.734564196559752,
+      "ci95_lo": -17.81371957030043,
+      "ci95_hi": -6.190878660660046,
+      "minimal_detectable_difference_mm": 5.811420454820192,
+      "gap_range_across_settings_mm": [
+        -12.941200675034167,
+        1.905902494443012
+      ],
+      "ranking_flips": [
+        "align_none_camera"
+      ],
+      "n_flips": 1,
+      "gap_below_mdd": false,
+      "gap_below_smaller_arm_spread": true,
+      "resolvable": false
+    },
+    {
+      "a": "geometry_3",
+      "b": "pose_rfm_100x4",
+      "headline_gap_mm": -18.943763010217694,
+      "ci95_lo": -28.504489842603444,
+      "ci95_hi": -10.542078232678463,
+      "minimal_detectable_difference_mm": 8.98120580496249,
+      "gap_range_across_settings_mm": [
+        -20.86449177266981,
+        6.125976231622303
+      ],
+      "ranking_flips": [
+        "align_none_camera"
+      ],
+      "n_flips": 1,
+      "gap_below_mdd": false,
+      "gap_below_smaller_arm_spread": true,
+      "resolvable": false
+    },
+    {
+      "a": "geometry_3",
+      "b": "pose_rfm_100x20",
+      "headline_gap_mm": -6.8314578749205035,
+      "ci95_lo": -16.0043171944756,
+      "ci95_hi": 1.2269543317123575,
+      "minimal_detectable_difference_mm": 8.615635763093978,
+      "gap_range_across_settings_mm": [
+        -10.159060144922606,
+        12.48661104876794
+      ],
+      "ranking_flips": [
+        "align_none_camera"
+      ],
+      "n_flips": 1,
+      "gap_below_mdd": true,
+      "gap_below_smaller_arm_spread": true,
+      "resolvable": false
+    },
+    {
+      "a": "geometry_3",
+      "b": "geometry_1",
+      "headline_gap_mm": -12.759299947538231,
+      "ci95_lo": -17.095827753822068,
+      "ci95_hi": -8.60141436686415,
+      "minimal_detectable_difference_mm": 4.247206693478959,
+      "gap_range_across_settings_mm": [
+        -16.50895722122216,
+        -6.4029908616728335
+      ],
+      "ranking_flips": [],
+      "n_flips": 0,
+      "gap_below_mdd": false,
+      "gap_below_smaller_arm_spread": true,
+      "resolvable": false
+    },
+    {
+      "a": "geometry_3",
+      "b": "geometry_2",
+      "headline_gap_mm": -5.273023163093337,
+      "ci95_lo": -8.953639250273723,
+      "ci95_hi": -2.256631878388923,
+      "minimal_detectable_difference_mm": 3.3485036859423998,
+      "gap_range_across_settings_mm": [
+        -6.064558752904986,
+        -2.6696997995952714
+      ],
+      "ranking_flips": [],
+      "n_flips": 0,
+      "gap_below_mdd": false,
+      "gap_below_smaller_arm_spread": true,
+      "resolvable": false
+    },
+    {
+      "a": "pose_only",
+      "b": "one_step",
+      "headline_gap_mm": -0.3114537522726893,
+      "ci95_lo": -0.6255012329632801,
+      "ci95_hi": -0.03253117875807074,
+      "minimal_detectable_difference_mm": 0.29648502710260466,
+      "gap_range_across_settings_mm": [
+        -0.7158529662376623,
+        0.1474726353144007
+      ],
+      "ranking_flips": [
+        "align_pelvis"
+      ],
+      "n_flips": 1,
+      "gap_below_mdd": false,
+      "gap_below_smaller_arm_spread": true,
+      "resolvable": false
+    },
+    {
+      "a": "pose_only",
+      "b": "pose_rfm_20x2",
+      "headline_gap_mm": -22.141847330199976,
+      "ci95_lo": -29.062783502266335,
+      "ci95_hi": -15.43405385153115,
+      "minimal_detectable_difference_mm": 6.814364825367592,
+      "gap_range_across_settings_mm": [
+        -27.37877744722386,
+        -7.527813771781666
+      ],
+      "ranking_flips": [],
+      "n_flips": 0,
+      "gap_below_mdd": false,
+      "gap_below_smaller_arm_spread": true,
+      "resolvable": false
+    },
+    {
+      "a": "pose_only",
+      "b": "pose_rfm_50x2",
+      "headline_gap_mm": -26.673485114572056,
+      "ci95_lo": -32.074960993738536,
+      "ci95_hi": -21.154115650137783,
+      "minimal_detectable_difference_mm": 5.4604226718003765,
+      "gap_range_across_settings_mm": [
+        -38.89081617349832,
+        -11.266838585703113
+      ],
+      "ranking_flips": [],
+      "n_flips": 0,
+      "gap_below_mdd": false,
+      "gap_below_smaller_arm_spread": false,
+      "resolvable": true
+    },
+    {
+      "a": "pose_only",
+      "b": "pose_rfm_100x4",
+      "headline_gap_mm": -33.882683928229994,
+      "ci95_lo": -44.464308633375936,
+      "ci95_hi": -24.250658276728597,
+      "minimal_detectable_difference_mm": 10.10682517832367,
+      "gap_range_across_settings_mm": [
+        -42.75898999530423,
+        -7.0467648485238215
+      ],
+      "ranking_flips": [],
+      "n_flips": 0,
+      "gap_below_mdd": false,
+      "gap_below_smaller_arm_spread": false,
+      "resolvable": true
+    },
+    {
+      "a": "pose_only",
+      "b": "pose_rfm_100x20",
+      "headline_gap_mm": -21.770378792932807,
+      "ci95_lo": -30.358856627405583,
+      "ci95_hi": -13.273197106659072,
+      "minimal_detectable_difference_mm": 8.542829760373255,
+      "gap_range_across_settings_mm": [
+        -29.34580644902617,
+        -0.686130031378184
+      ],
+      "ranking_flips": [],
+      "n_flips": 0,
+      "gap_below_mdd": false,
+      "gap_below_smaller_arm_spread": true,
+      "resolvable": false
+    },
+    {
+      "a": "pose_only",
+      "b": "geometry_1",
+      "headline_gap_mm": -27.698220865550528,
+      "ci95_lo": -36.91645663056017,
+      "ci95_hi": -19.74572811494896,
+      "minimal_detectable_difference_mm": 8.585364257805605,
+      "gap_range_across_settings_mm": [
+        -37.96795444206657,
+        -19.575731941818958
+      ],
+      "ranking_flips": [],
+      "n_flips": 0,
+      "gap_below_mdd": false,
+      "gap_below_smaller_arm_spread": false,
+      "resolvable": true
+    },
+    {
+      "a": "pose_only",
+      "b": "geometry_2",
+      "headline_gap_mm": -20.21194408110564,
+      "ci95_lo": -27.078502807489546,
+      "ci95_hi": -13.825432666232658,
+      "minimal_detectable_difference_mm": 6.626535070628444,
+      "gap_range_across_settings_mm": [
+        -29.6534355265902,
+        -16.795706640182516
+      ],
+      "ranking_flips": [],
+      "n_flips": 0,
+      "gap_below_mdd": false,
+      "gap_below_smaller_arm_spread": true,
+      "resolvable": false
+    },
+    {
+      "a": "one_step",
+      "b": "pose_rfm_20x2",
+      "headline_gap_mm": -21.830393577927286,
+      "ci95_lo": -28.73706373103784,
+      "ci95_hi": -14.962448883259183,
+      "minimal_detectable_difference_mm": 6.887307423889328,
+      "gap_range_across_settings_mm": [
+        -27.193197791260204,
+        -6.811960805544004
+      ],
+      "ranking_flips": [],
+      "n_flips": 0,
+      "gap_below_mdd": false,
+      "gap_below_smaller_arm_spread": true,
+      "resolvable": false
+    },
+    {
+      "a": "one_step",
+      "b": "pose_rfm_50x2",
+      "headline_gap_mm": -26.362031362299355,
+      "ci95_lo": -31.778218097048875,
+      "ci95_hi": -20.790472766046943,
+      "minimal_detectable_difference_mm": 5.493872665500966,
+      "gap_range_across_settings_mm": [
+        -39.03828880881272,
+        -10.55098561946545
+      ],
+      "ranking_flips": [],
+      "n_flips": 0,
+      "gap_below_mdd": false,
+      "gap_below_smaller_arm_spread": false,
+      "resolvable": true
+    },
+    {
+      "a": "one_step",
+      "b": "pose_rfm_100x4",
+      "headline_gap_mm": -33.57123017595731,
+      "ci95_lo": -44.11604669513918,
+      "ci95_hi": -23.881697523280415,
+      "minimal_detectable_difference_mm": 10.117174585929384,
+      "gap_range_across_settings_mm": [
+        -42.906462630618634,
+        -6.330911882286159
+      ],
+      "ranking_flips": [],
+      "n_flips": 0,
+      "gap_below_mdd": false,
+      "gap_below_smaller_arm_spread": false,
+      "resolvable": true
+    },
+    {
+      "a": "one_step",
+      "b": "pose_rfm_100x20",
+      "headline_gap_mm": -21.458925040660116,
+      "ci95_lo": -29.990490219527764,
+      "ci95_hi": -13.131216676493306,
+      "minimal_detectable_difference_mm": 8.42963677151723,
+      "gap_range_across_settings_mm": [
+        -29.49327908434057,
+        0.0297229348594783
+      ],
+      "ranking_flips": [
+        "align_none_camera"
+      ],
+      "n_flips": 1,
+      "gap_below_mdd": false,
+      "gap_below_smaller_arm_spread": true,
+      "resolvable": false
+    },
+    {
+      "a": "one_step",
+      "b": "geometry_1",
+      "headline_gap_mm": -27.386767113277845,
+      "ci95_lo": -36.46416842666244,
+      "ci95_hi": -19.53097305718032,
+      "minimal_detectable_difference_mm": 8.46659768474106,
+      "gap_range_across_settings_mm": [
+        -38.11542707738097,
+        -18.859878975581296
+      ],
+      "ranking_flips": [],
+      "n_flips": 0,
+      "gap_below_mdd": false,
+      "gap_below_smaller_arm_spread": false,
+      "resolvable": true
+    },
+    {
+      "a": "one_step",
+      "b": "geometry_2",
+      "headline_gap_mm": -19.900490328832948,
+      "ci95_lo": -26.67767867142901,
+      "ci95_hi": -13.562730104065915,
+      "minimal_detectable_difference_mm": 6.557474283681548,
+      "gap_range_across_settings_mm": [
+        -29.8009081619046,
+        -16.079853673944854
+      ],
+      "ranking_flips": [],
+      "n_flips": 0,
+      "gap_below_mdd": false,
+      "gap_below_smaller_arm_spread": true,
+      "resolvable": false
+    },
+    {
+      "a": "pose_rfm_20x2",
+      "b": "pose_rfm_50x2",
+      "headline_gap_mm": -4.531637784372073,
+      "ci95_lo": -8.534557786081944,
+      "ci95_hi": -0.13708988386059304,
+      "minimal_detectable_difference_mm": 4.198733951110675,
+      "gap_range_across_settings_mm": [
+        -11.84509101755252,
+        -1.1745862795028472
+      ],
+      "ranking_flips": [],
+      "n_flips": 0,
+      "gap_below_mdd": false,
+      "gap_below_smaller_arm_spread": true,
+      "resolvable": false
+    },
+    {
+      "a": "pose_rfm_20x2",
+      "b": "pose_rfm_100x4",
+      "headline_gap_mm": -11.740836598030016,
+      "ci95_lo": -17.27824977708282,
+      "ci95_hi": -6.657822335416271,
+      "minimal_detectable_difference_mm": 5.310213720833275,
+      "gap_range_across_settings_mm": [
+        -15.71326483935843,
+        0.48104892325784476
+      ],
+      "ranking_flips": [
+        "align_none_camera"
+      ],
+      "n_flips": 1,
+      "gap_below_mdd": false,
+      "gap_below_smaller_arm_spread": true,
+      "resolvable": false
+    },
+    {
+      "a": "pose_rfm_20x2",
+      "b": "pose_rfm_100x20",
+      "headline_gap_mm": 0.37146853726717344,
+      "ci95_lo": -5.202680343286699,
+      "ci95_hi": 5.3289534640607386,
+      "minimal_detectable_difference_mm": 5.265816903673718,
+      "gap_range_across_settings_mm": [
+        -2.3000812930803676,
+        6.841683740403482
+      ],
+      "ranking_flips": [
+        "align_pelvis",
+        "joints_smpl24",
+        "reduction_pooled_over_joints_median",
+        "loso_drop_courtyard_hug_00",
+        "loso_drop_courtyard_jumpBench_01",
+        "loso_drop_outdoors_crosscountry_00",
+        "loso_drop_outdoors_golf_00",
+        "loso_drop_outdoors_parcours_00"
+      ],
+      "n_flips": 8,
+      "gap_below_mdd": true,
+      "gap_below_smaller_arm_spread": true,
+      "resolvable": false
+    },
+    {
+      "a": "pose_rfm_20x2",
+      "b": "geometry_1",
+      "headline_gap_mm": -5.556373535350556,
+      "ci95_lo": -14.804991378540345,
+      "ci95_hi": 5.096397026242853,
+      "minimal_detectable_difference_mm": 9.950694202391599,
+      "gap_range_across_settings_mm": [
+        -12.047918170037292,
+        -3.2297822357734844
+      ],
+      "ranking_flips": [],
+      "n_flips": 0,
+      "gap_below_mdd": true,
+      "gap_below_smaller_arm_spread": true,
+      "resolvable": false
+    },
+    {
+      "a": "pose_rfm_20x2",
+      "b": "geometry_2",
+      "headline_gap_mm": 1.9299032490943389,
+      "ci95_lo": -5.811321783057113,
+      "ci95_hi": 11.142898130108497,
+      "minimal_detectable_difference_mm": 8.477109956582805,
+      "gap_range_across_settings_mm": [
+        -9.26789286840085,
+        5.003785806538289
+      ],
+      "ranking_flips": [
+        "align_none_camera",
+        "align_pelvis",
+        "loso_drop_outdoors_parcours_00"
+      ],
+      "n_flips": 3,
+      "gap_below_mdd": true,
+      "gap_below_smaller_arm_spread": true,
+      "resolvable": false
+    },
+    {
+      "a": "pose_rfm_50x2",
+      "b": "pose_rfm_100x4",
+      "headline_gap_mm": -7.209198813657945,
+      "ci95_lo": -14.702672123048488,
+      "ci95_hi": -0.04827124194923407,
+      "minimal_detectable_difference_mm": 7.327200440549627,
+      "gap_range_across_settings_mm": [
+        -10.9231247100211,
+        4.220073737179291
+      ],
+      "ranking_flips": [
+        "align_none_camera"
+      ],
+      "n_flips": 1,
+      "gap_below_mdd": true,
+      "gap_below_smaller_arm_spread": true,
+      "resolvable": false
+    },
+    {
+      "a": "pose_rfm_50x2",
+      "b": "pose_rfm_100x20",
+      "headline_gap_mm": 4.903106321639248,
+      "ci95_lo": -1.941563388496714,
+      "ci95_hi": 11.421773409177725,
+      "minimal_detectable_difference_mm": 6.681668398837219,
+      "gap_range_across_settings_mm": [
+        0.4419053578182002,
+        10.580708554324929
+      ],
+      "ranking_flips": [],
+      "n_flips": 0,
+      "gap_below_mdd": true,
+      "gap_below_smaller_arm_spread": true,
+      "resolvable": false
+    },
+    {
+      "a": "pose_rfm_50x2",
+      "b": "geometry_1",
+      "headline_gap_mm": -1.0247357509784818,
+      "ci95_lo": -9.663019712102818,
+      "ci95_hi": 8.078605004254644,
+      "minimal_detectable_difference_mm": 8.870812358178732,
+      "gap_range_across_settings_mm": [
+        -8.308893356115846,
+        1.276086815930789
+      ],
+      "ranking_flips": [
+        "align_pelvis",
+        "reduction_pooled_over_joints_median",
+        "loso_drop_courtyard_basketball_01",
+        "loso_drop_downtown_walkDownhill_00",
+        "loso_drop_outdoors_crosscountry_00",
+        "loso_drop_outdoors_freestyle_01"
+      ],
+      "n_flips": 6,
+      "gap_below_mdd": true,
+      "gap_below_smaller_arm_spread": true,
+      "resolvable": false
+    },
+    {
+      "a": "pose_rfm_50x2",
+      "b": "geometry_2",
+      "headline_gap_mm": 6.461541033466414,
+      "ci95_lo": -0.17797635666518777,
+      "ci95_hi": 13.657115136850464,
+      "minimal_detectable_difference_mm": 6.917545746757826,
+      "gap_range_across_settings_mm": [
+        -5.528868054479403,
+        9.237380646908122
+      ],
+      "ranking_flips": [
+        "align_none_camera"
+      ],
+      "n_flips": 1,
+      "gap_below_mdd": true,
+      "gap_below_smaller_arm_spread": true,
+      "resolvable": false
+    },
+    {
+      "a": "pose_rfm_100x4",
+      "b": "pose_rfm_100x20",
+      "headline_gap_mm": 12.112305135297193,
+      "ci95_lo": 4.745545081738974,
+      "ci95_hi": 19.221586019149992,
+      "minimal_detectable_difference_mm": 7.238020468705509,
+      "gap_range_across_settings_mm": [
+        6.3606348171456375,
+        14.037022896194117
+      ],
+      "ranking_flips": [],
+      "n_flips": 0,
+      "gap_below_mdd": false,
+      "gap_below_smaller_arm_spread": true,
+      "resolvable": false
+    },
+    {
+      "a": "pose_rfm_100x4",
+      "b": "geometry_1",
+      "headline_gap_mm": 6.184463062679464,
+      "ci95_lo": -2.724666247138381,
+      "ci95_hi": 16.67257839368062,
+      "minimal_detectable_difference_mm": 9.6986223204095,
+      "gap_range_across_settings_mm": [
+        -12.528967093295137,
+        8.223937857983543
+      ],
+      "ranking_flips": [
+        "align_none_camera"
+      ],
+      "n_flips": 1,
+      "gap_below_mdd": true,
+      "gap_below_smaller_arm_spread": true,
+      "resolvable": false
+    },
+    {
+      "a": "pose_rfm_100x4",
+      "b": "geometry_2",
+      "headline_gap_mm": 13.67073984712436,
+      "ci95_lo": 4.506371568956172,
+      "ci95_hi": 24.034580383094077,
+      "minimal_detectable_difference_mm": 9.764104407068952,
+      "gap_range_across_settings_mm": [
+        -9.748941791658694,
+        15.904093347150479
+      ],
+      "ranking_flips": [
+        "align_none_camera"
+      ],
+      "n_flips": 1,
+      "gap_below_mdd": false,
+      "gap_below_smaller_arm_spread": true,
+      "resolvable": false
+    },
+    {
+      "a": "pose_rfm_100x20",
+      "b": "geometry_1",
+      "headline_gap_mm": -5.927842072617728,
+      "ci95_lo": -16.328835742688273,
+      "ci95_hi": 6.099050520529827,
+      "minimal_detectable_difference_mm": 11.21394313160905,
+      "gap_range_across_settings_mm": [
+        -18.889601910440774,
+        -3.4727138024366866
+      ],
+      "ranking_flips": [],
+      "n_flips": 0,
+      "gap_below_mdd": true,
+      "gap_below_smaller_arm_spread": true,
+      "resolvable": false
+    },
+    {
+      "a": "pose_rfm_100x20",
+      "b": "geometry_2",
+      "headline_gap_mm": 1.5584347118271664,
+      "ci95_lo": -6.938246494843619,
+      "ci95_hi": 11.786935448722376,
+      "minimal_detectable_difference_mm": 9.362590971782998,
+      "gap_range_across_settings_mm": [
+        -16.109576608804332,
+        4.78991349459362
+      ],
+      "ranking_flips": [
+        "align_none_camera",
+        "align_pelvis",
+        "loso_drop_outdoors_parcours_00",
+        "loso_drop_outdoors_parcours_01"
+      ],
+      "n_flips": 4,
+      "gap_below_mdd": true,
+      "gap_below_smaller_arm_spread": true,
+      "resolvable": false
+    },
+    {
+      "a": "geometry_1",
+      "b": "geometry_2",
+      "headline_gap_mm": 7.486276784444894,
+      "ci95_lo": 2.7840523709452807,
+      "ci95_hi": 12.177619759601978,
+      "minimal_detectable_difference_mm": 4.6967836943283485,
+      "gap_range_across_settings_mm": [
+        2.7800253016364422,
+        10.444398468317175
+      ],
+      "ranking_flips": [],
+      "n_flips": 0,
+      "gap_below_mdd": false,
+      "gap_below_smaller_arm_spread": true,
+      "resolvable": false
+    }
+  ],
+  "target_recovery": {
+    "method": "The cache stores gendered target joints/vertices and rotations but not betas or gender.\n    With rotations fixed, SMPL vertices are exactly affine in (betas, translation), so both are\n    recovered by linear least squares for each gender; the gender with the smaller residual wins.",
+    "max_vertex_residual_mm": 0.002001756802201271,
+    "max_joint22_residual_mm": 0.0014688040828332305,
+    "genders": {
+      "male": 22,
+      "female": 22
+    },
+    "per_image": [
+      {
+        "id": "outdoors_freestyle_01/image_00091/p0",
+        "gender": "female",
+        "vertex_residual_mm": 0.00117104547098279,
+        "joint22_residual_mm": 0.0009675719775259495
+      },
+      {
+        "id": "courtyard_jumpBench_01/image_00206/p0",
+        "gender": "male",
+        "vertex_residual_mm": 0.0004917383193969727,
+        "joint22_residual_mm": 0.00027028258773498237
+      },
+      {
+        "id": "courtyard_hug_00/image_00227/p1",
+        "gender": "male",
+        "vertex_residual_mm": 0.0006848052144050598,
+        "joint22_residual_mm": 0.0004929222050122917
+      },
+      {
+        "id": "outdoors_golf_00/image_00227/p0",
+        "gender": "female",
+        "vertex_residual_mm": 0.0006364034488797188,
+        "joint22_residual_mm": 0.000488794466946274
+      },
+      {
+        "id": "downtown_walkDownhill_00/image_00145/p0",
+        "gender": "male",
+        "vertex_residual_mm": 0.0007152945618145168,
+        "joint22_residual_mm": 0.00035762786865234375
+      },
+      {
+        "id": "outdoors_crosscountry_00/image_00000/p0",
+        "gender": "female",
+        "vertex_residual_mm": 0.0010009321849793196,
+        "joint22_residual_mm": 0.0005462855915538967
+      },
+      {
+        "id": "outdoors_parcours_00/image_01100/p0",
+        "gender": "female",
+        "vertex_residual_mm": 0.0004915124736726284,
+        "joint22_residual_mm": 0.00030392524786293507
+      },
+      {
+        "id": "courtyard_rangeOfMotions_01/image_00375/p1",
+        "gender": "male",
+        "vertex_residual_mm": 0.0004185608704574406,
+        "joint22_residual_mm": 0.0003223614185117185
+      },
+      {
+        "id": "courtyard_basketball_01/image_00957/p0",
+        "gender": "male",
+        "vertex_residual_mm": 0.0004842304333578795,
+        "joint22_residual_mm": 0.0002767767873592675
+      },
+      {
+        "id": "courtyard_dancing_00/image_00354/p1",
+        "gender": "male",
+        "vertex_residual_mm": 0.0005094803054817021,
+        "joint22_residual_mm": 0.00030135735869407654
+      },
+      {
+        "id": "outdoors_parcours_01/image_00876/p0",
+        "gender": "female",
+        "vertex_residual_mm": 0.0011498300591483712,
+        "joint22_residual_mm": 0.0005640832823701203
+      },
+      {
+        "id": "outdoors_freestyle_01/image_00181/p0",
+        "gender": "female",
+        "vertex_residual_mm": 0.0008683682535775006,
+        "joint22_residual_mm": 0.0005990192294120789
+      },
+      {
+        "id": "courtyard_jumpBench_01/image_00412/p0",
+        "gender": "male",
+        "vertex_residual_mm": 0.0005339524941518903,
+        "joint22_residual_mm": 0.0003223614185117185
+      },
+      {
+        "id": "courtyard_hug_00/image_00513/p0",
+        "gender": "female",
+        "vertex_residual_mm": 0.000584003864787519,
+        "joint22_residual_mm": 0.0004924151580780745
+      },
+      {
+        "id": "outdoors_golf_00/image_00113/p0",
+        "gender": "female",
+        "vertex_residual_mm": 0.0005960464477539062,
+        "joint22_residual_mm": 0.0004842304333578795
+      },
+      {
+        "id": "downtown_walkDownhill_00/image_00436/p0",
+        "gender": "male",
+        "vertex_residual_mm": 0.0010749512584879994,
+        "joint22_residual_mm": 0.0009652457083575428
+      },
+      {
+        "id": "outdoors_crosscountry_00/image_00382/p0",
+        "gender": "female",
+        "vertex_residual_mm": 0.0007426700904034078,
+        "joint22_residual_mm": 0.0005364418029785156
+      },
+      {
+        "id": "outdoors_parcours_00/image_01660/p0",
+        "gender": "female",
+        "vertex_residual_mm": 0.0009495910489931703,
+        "joint22_residual_mm": 0.0006201461656019092
+      },
+      {
+        "id": "courtyard_rangeOfMotions_01/image_00337/p1",
+        "gender": "male",
+        "vertex_residual_mm": 0.0005344201344996691,
+        "joint22_residual_mm": 0.00027028258773498237
+      },
+      {
+        "id": "courtyard_basketball_01/image_00638/p0",
+        "gender": "male",
+        "vertex_residual_mm": 0.000761017668992281,
+        "joint22_residual_mm": 0.000345955922966823
+      },
+      {
+        "id": "courtyard_dancing_00/image_00184/p0",
+        "gender": "female",
+        "vertex_residual_mm": 0.00042996046249754727,
+        "joint22_residual_mm": 0.00029990324401296675
+      },
+      {
+        "id": "outdoors_parcours_01/image_01326/p0",
+        "gender": "female",
+        "vertex_residual_mm": 0.0017441362142562866,
+        "joint22_residual_mm": 0.0011396221816539764
+      },
+      {
+        "id": "outdoors_freestyle_01/image_00000/p0",
+        "gender": "female",
+        "vertex_residual_mm": 0.0016018575988709927,
+        "joint22_residual_mm": 0.0014688040828332305
+      },
+      {
+        "id": "courtyard_jumpBench_01/image_00618/p0",
+        "gender": "male",
+        "vertex_residual_mm": 0.0006617189501412213,
+        "joint22_residual_mm": 0.0004826228541787714
+      },
+      {
+        "id": "courtyard_hug_00/image_00451/p1",
+        "gender": "male",
+        "vertex_residual_mm": 0.0005364418029785156,
+        "joint22_residual_mm": 0.00023946401779539883
+      },
+      {
+        "id": "outdoors_golf_00/image_00000/p0",
+        "gender": "female",
+        "vertex_residual_mm": 0.0009583195787854493,
+        "joint22_residual_mm": 0.0005101335700601339
+      },
+      {
+        "id": "downtown_walkDownhill_00/image_00000/p0",
+        "gender": "male",
+        "vertex_residual_mm": 0.0011190761579200625,
+        "joint22_residual_mm": 0.0009570444235578179
+      },
+      {
+        "id": "outdoors_crosscountry_00/image_00186/p0",
+        "gender": "female",
+        "vertex_residual_mm": 0.0007539457292295992,
+        "joint22_residual_mm": 0.0005623090546578169
+      },
+      {
+        "id": "outdoors_parcours_00/image_00000/p0",
+        "gender": "female",
+        "vertex_residual_mm": 0.0009803107241168618,
+        "joint22_residual_mm": 0.0006314999191090465
+      },
+      {
+        "id": "courtyard_rangeOfMotions_01/image_00440/p1",
+        "gender": "male",
+        "vertex_residual_mm": 0.0005075152730569243,
+        "joint22_residual_mm": 0.00028272965573705733
+      },
+      {
+        "id": "courtyard_basketball_01/image_00319/p0",
+        "gender": "male",
+        "vertex_residual_mm": 0.0007177349762059748,
+        "joint22_residual_mm": 0.0003371747734490782
+      },
+      {
+        "id": "courtyard_dancing_00/image_00154/p1",
+        "gender": "male",
+        "vertex_residual_mm": 0.0004842304333578795,
+        "joint22_residual_mm": 0.00029950961470603943
+      },
+      {
+        "id": "outdoors_parcours_01/image_00439/p0",
+        "gender": "female",
+        "vertex_residual_mm": 0.0010435068979859352,
+        "joint22_residual_mm": 0.0008108477341011167
+      },
+      {
+        "id": "outdoors_freestyle_01/image_00272/p0",
+        "gender": "female",
+        "vertex_residual_mm": 0.0008387447451241314,
+        "joint22_residual_mm": 0.000622290768660605
+      },
+      {
+        "id": "courtyard_jumpBench_01/image_00000/p0",
+        "gender": "male",
+        "vertex_residual_mm": 0.001039776485413313,
+        "joint22_residual_mm": 0.0006750078173354268
+      },
+      {
+        "id": "courtyard_hug_00/image_00115/p1",
+        "gender": "male",
+        "vertex_residual_mm": 0.0005693725543096662,
+        "joint22_residual_mm": 0.0004831401165574789
+      },
+      {
+        "id": "outdoors_golf_00/image_00340/p0",
+        "gender": "female",
+        "vertex_residual_mm": 0.0006027147173881531,
+        "joint22_residual_mm": 0.000488794466946274
+      },
+      {
+        "id": "downtown_walkDownhill_00/image_00291/p0",
+        "gender": "male",
+        "vertex_residual_mm": 0.001056196982972324,
+        "joint22_residual_mm": 0.0005529515910893679
+      },
+      {
+        "id": "outdoors_crosscountry_00/image_00543/p0",
+        "gender": "female",
+        "vertex_residual_mm": 0.0009629425476305187,
+        "joint22_residual_mm": 0.0005057621747255325
+      },
+      {
+        "id": "outdoors_parcours_00/image_00544/p0",
+        "gender": "female",
+        "vertex_residual_mm": 0.000581718108151108,
+        "joint22_residual_mm": 0.0004339283623266965
+      },
+      {
+        "id": "courtyard_rangeOfMotions_01/image_00291/p1",
+        "gender": "male",
+        "vertex_residual_mm": 0.00048147127381525934,
+        "joint22_residual_mm": 0.00027028258773498237
+      },
+      {
+        "id": "courtyard_basketball_01/image_00000/p0",
+        "gender": "male",
+        "vertex_residual_mm": 0.0014070358593016863,
+        "joint22_residual_mm": 0.0011466151336207986
+      },
+      {
+        "id": "courtyard_dancing_00/image_00344/p1",
+        "gender": "male",
+        "vertex_residual_mm": 0.0004933162126690149,
+        "joint22_residual_mm": 0.00029950961470603943
+      },
+      {
+        "id": "outdoors_parcours_01/image_00000/p0",
+        "gender": "female",
+        "vertex_residual_mm": 0.002001756802201271,
+        "joint22_residual_mm": 0.0014259765157476068
+      }
+    ]
+  },
+  "notes": [
+    "mean of per-image means and the pooled mean over joints are identical by construction for a fixed joint count",
+    "the 12 detector-mapped joints are SMPL joints [1, 2, 4, 5, 7, 8, 16, 17, 18, 19, 20, 21]",
+    "SMPL-24 gendered targets are regenerated from the recovered gendered parameters (cache holds 22 joints)"
+  ],
+  "peak_rss_gib": 0.8074798583984375
+}

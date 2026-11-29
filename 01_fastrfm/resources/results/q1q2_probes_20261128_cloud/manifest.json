@@ -1,0 +1,219 @@
+{
+  "name": "q1q2_probes_20261128_cloud",
+  "scope": "development only: 44 cached 3DPW-validation images, CPU",
+  "git": {
+    "base_commit": "8179dce102770b504369a90efed9ce062b1bf254",
+    "preregistration_commit": "57bb608",
+    "dirty": "code pack overlaid on checkout, not committed"
+  },
+  "posedflow_commit": "bf9b78b8816257fdd63f7396c3ee89e593d015d5",
+  "hardware": {
+    "cpu": "Intel(R) Xeon(R) Processor",
+    "vcpus": 2,
+    "ram_gib": 7.8,
+    "threads": 2,
+    "omp_num_threads": 2,
+    "torch": "2.15.0+cpu",
+    "python": "3.12.16"
+  },
+  "rng": {
+    "observation": "numpy default_rng(sha256('obs|<image id>|<setting>')[:8])",
+    "dflow_source": "torch manual_seed(k) inside PoseDFlow.fit, k = 0..3",
+    "bootstrap": {
+      "seed": 20261128,
+      "resamples": 10000,
+      "unit": "sequence"
+    }
+  },
+  "asset_sha256": {
+    "validation.pt": "a9a771b3616190ad8ae070ac5473f0512011590c06034e181b3e188c03ac89f2",
+    "train.pt": "dea36bb52e10e03c6d686441c20ed11c1d00bc703f89b5f387bd88292785e5c9",
+    "seed0/pose_only.pt": "80c96d90fce25b49a347fa3a430eeae42f27407215053fd98e744accf1364f10",
+    "seed0/one_step.pt": "afb74af0dc7e6774f6398c7d7bdab684ba4a4e1990800601a3cf959a62554f99",
+    "cached per_image.jsonl": "f8a2c38debfd5ef1d021f4ddce6e62cd18c7d613c11f8db9c462a72d46916d1b",
+    "frozen benchmark_original.py": "0679ccde036290b458ca2c5eb9a78f1871c27caa21a738d00b9928b85ff13fa6",
+    "PoseRFM checkpoint": "684f5515b6a0e9435fdbeedb62a7f1b006a23b3d2b59e3a45cd644646ae6e176",
+    "runtime fastrfm_one_step.py": "a1ee6e25eaebafc6ff1c5e4b653b005f97c70623e3fecbc0fb312b81d07bf3ad",
+    "runtime fastrfm_posedflow.py": "28bfa77979fc04b0f715f8a15edfac2e5216a46906ca3390cbb2ee0687b430f3",
+    "SMPL basicmodel_f_lbs_10_207_0_v1.1.0.pkl": "6d4a1791b6b94880397e1a3a4539b703a228d2150c57de7b288389a8115f4ef0",
+    "SMPL basicmodel_m_lbs_10_207_0_v1.1.0.pkl": "ed4d55bb3041fefc6f73b70694d6c8edc1020c0d07340be5cc651cae2c6a6ae3",
+    "SMPL basicmodel_neutral_lbs_10_207_0_v1.1.0.pkl": "4924f235e63f7c5d5b690acedf736419c2edb846a2d69fc0956169615fa75688"
+  },
+  "files": {
+    "PREREGISTERED_READINGS.md": {
+      "sha256": "a26afecb54c385ef58153bb4c00d46e2675994427a3a67b9401119301f35739b",
+      "bytes": 1841,
+      "committed": true
+    },
+    "README.md": {
+      "sha256": "dbd594701bd4d39e72efffad7775bf4bd59aff274a901746774b074e521b5853",
+      "bytes": 51799,
+      "committed": true
+    },
+    "README.template.md": {
+      "sha256": "5d8aa8366ed5a58ce59be87feb5e7e9f1eb4cb141b1d12ddde672e6300fee746",
+      "bytes": 17868,
+      "committed": true
+    },
+    "common.py": {
+      "sha256": "7ed4710600178207f4e33972cbf2667caf39c7717e776358cc89dea295d7fc03",
+      "bytes": 9403,
+      "committed": true
+    },
+    "make_report.py": {
+      "sha256": "ab9bd5edca461f56d33fafa949a7bfc8712865904e3592c0cf78e644312c2633",
+      "bytes": 11637,
+      "committed": true
+    },
+    "p0_reproduce.py": {
+      "sha256": "1838334c5edd286a3cacaf28bb7bd487760ba8b35c36a6b11f69ed0e044a140e",
+      "bytes": 3501,
+      "committed": true
+    },
+    "p0_reproduction/per_image.csv": {
+      "sha256": "fcdaecd6823cac5c2998cadae340aff18f50bea10f5739f61d7bb473bb24dbc9",
+      "bytes": 70528,
+      "committed": true
+    },
+    "p0_reproduction/per_image.jsonl": {
+      "sha256": "b108ddab76839b6e2d97b9b5cf824a1719dbafffa6122ec9db1ae902f58de96b",
+      "bytes": 149768,
+      "committed": false
+    },
+    "p0_reproduction/summary.json": {
+      "sha256": "c096fdcf022deaaba751b34393ca5b0c1163b9c9af794a95ea8d1790a8280ba9",
+      "bytes": 4768,
+      "committed": true
+    },
+    "p1_aggregate.py": {
+      "sha256": "1984c1c391cfd4ea331c01652ed585834a63d9ed7af3b806a0d885cfc4c73a5c",
+      "bytes": 12967,
+      "committed": true
+    },
+    "p1_diagnostics.py": {
+      "sha256": "875baeca209c15a011e0a9b1e176c0c5752ab2b3785bcf1f1524a370684283bf",
+      "bytes": 5230,
+      "committed": true
+    },
+    "p1_grid/aggregates.csv": {
+      "sha256": "4a8c353ad8249804bb155158e9d4c04ca6a5b582d76b67074b5c0be72748840f",
+      "bytes": 103742,
+      "committed": true
+    },
+    "p1_grid/arms_by_setting.png": {
+      "sha256": "f45d17bfdf268f93c5a3757b0311c366edc1f9fdcd4928e001397f38c1c4a719",
+      "bytes": 93786,
+      "committed": true
+    },
+    "p1_grid/diagnostics.json": {
+      "sha256": "4ef3b0afdfa614e3b6913d2f7b5fe64b8feb4f9872f212a3ffb6f3859b13f3ef",
+      "bytes": 25628,
+      "committed": true
+    },
+    "p1_grid/paired_differences.csv": {
+      "sha256": "41efeeb2562d5395c33579a2ef8dc0aca148e7fcc98ebcaec9f4b310fd3784d8",
+      "bytes": 128465,
+      "committed": true
+    },
+    "p1_grid/paired_differences.png": {
+      "sha256": "6fd9c4c30094ee94cd9dd68ce661bb0eeb0c51b652706932c02c8c1dc0dcbf38",
+      "bytes": 50084,
+      "committed": true
+    },
+    "p1_grid/quality_vs_cpu_time_E0.png": {
+      "sha256": "c103254938b9b085592019b37141b68f817dd5fda1833e546de0ae70582d7e73",
+      "bytes": 62610,
+      "committed": true
+    },
+    "p1_grid/rows.csv": {
+      "sha256": "63d6f1ddc65c92525c248bb0e4c4fb69b4adcb400434be58a8e19d8851ea7f98",
+      "bytes": 1957274,
+      "committed": true
+    },
+    "p1_grid/rows.jsonl": {
+      "sha256": "18a75c3e4193063bc558c28f77aadd9c6e764a80fa54e842153f283343b0fdb4",
+      "bytes": 3687116,
+      "committed": false
+    },
+    "p1_grid/software_checks.json": {
+      "sha256": "285b6223e9ae35073e625986a0d13848bb1e85573a6439ae71789d0b938b3576",
+      "bytes": 645,
+      "committed": true
+    },
+    "p1_grid/summary.json": {
+      "sha256": "7a88703db48b2c75e590897da20502e75dd00e4f2cc6d50fddb14b4651248e10",
+      "bytes": 13476,
+      "committed": true
+    },
+    "p1_grid.py": {
+      "sha256": "0e38677c7f203ca51728f64db1cc75f7cb232ab00455cc66548c7fa9abd1ce6a",
+      "bytes": 5767,
+      "committed": true
+    },
+    "p2_amass_distance/correlations.json": {
+      "sha256": "55f1c5b3d9ebf8977a40320e8d144ceb37f59a58dd151eed886f0920134e4c49",
+      "bytes": 12415,
+      "committed": true
+    },
+    "p2_amass_distance/distances.csv": {
+      "sha256": "3f7938edfc4aa9bd6062f906d9a43fe46c420dc71260609bc3acf1ec9bd96bd9",
+      "bytes": 5083,
+      "committed": true
+    },
+    "p2_amass_distance/gains.csv": {
+      "sha256": "d992ddcb942d9fb850add510dc130a2e6f25e9175245bf7cdadf617876cf57e1",
+      "bytes": 12123,
+      "committed": true
+    },
+    "p2_amass_distance/reference_set.json": {
+      "sha256": "85c203bf806bac0a232f6887bd15433515b16df653933a2e60109fe02b1900c9",
+      "bytes": 798,
+      "committed": true
+    },
+    "p2_amass_distance/scatter.png": {
+      "sha256": "1ba50b8e560e4250e3ab00480cd8e1cb30546014be38818a35006a03214bf014",
+      "bytes": 222937,
+      "committed": true
+    },
+    "p2_amass_distance.py": {
+      "sha256": "c5b2a6ca940af13cb072b1d33df37732208632241512e41fe3a8fef437818d9f",
+      "bytes": 8607,
+      "committed": true
+    },
+    "p3_eval_sensitivity/pairs.csv": {
+      "sha256": "7bf4bc46f2cab9006ffdcea2d09ef6ed5eeb1184dc89ce39716a2ad2f47d299d",
+      "bytes": 8370,
+      "committed": true
+    },
+    "p3_eval_sensitivity/per_image.csv": {
+      "sha256": "79c114cedc9afbaaf5c4103d2d21ec803b9b91d7d8f0d7b5b338263870f4e264",
+      "bytes": 303617,
+      "committed": true
+    },
+    "p3_eval_sensitivity/settings_table.csv": {
+      "sha256": "283839031d2aaab232ef651f4b87ba834aaf6f392ef9833ba48c1adceb5438a6",
+      "bytes": 2217,
+      "committed": true
+    },
+    "p3_eval_sensitivity/summary.json": {
+      "sha256": "44ec2b6f532c738cb81f77e9b97e4f86ce09b50da8859649608415e6aed34197",
+      "bytes": 46659,
+      "committed": true
+    },
+    "p3_eval_sensitivity.py": {
+      "sha256": "7add0de51a14ed47d273ecd9b66218611baddaecb4736041a8b9f360fa7d1193",
+      "bytes": 11731,
+      "committed": true
+    },
+    "pip_freeze.txt": {
+      "sha256": "70751b7b2ecf4ba48631fb0212eadf3a96f56e2728bc5000305818fdd4db45a0",
+      "bytes": 1118,
+      "committed": true
+    },
+    "test_probes.py": {
+      "sha256": "180d234ba1175be9746b6d56426a98504a2676fb46978bd825de8b5ec7c5eb08",
+      "bytes": 5897,
+      "committed": true
+    }
+  }
+}

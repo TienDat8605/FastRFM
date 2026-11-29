@@ -1,0 +1,27 @@
+{
+  "datasets": {
+    "CMU": {
+      "files": 2082,
+      "skipped": 6,
+      "raw_frames": 3509624,
+      "kept_frames": 351903
+    },
+    "KIT": {
+      "files": 4232,
+      "skipped": 0,
+      "raw_frames": 3971045,
+      "kept_frames": 399085
+    },
+    "BMLmovi": {
+      "files": 1801,
+      "skipped": 86,
+      "raw_frames": 1216725,
+      "kept_frames": 122564
+    }
+  },
+  "total_reference_poses": 873552,
+  "stride": 10,
+  "search": "exact, blocked brute force (float32), mean geodesic angle over body joints 1..21, root excluded",
+  "file_rule": "every *.npz with a 'poses' array under CMU/, KIT/, BMLmovi/ (the rule of generate_dataset_manifest for the train split); the populated split_manifest.json was not in the packs, see README deviations",
+  "peak_rss_gib": 1.179229736328125
+}
